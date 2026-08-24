@@ -21,12 +21,11 @@
       "images/miumiu-olive-crossbody-bag-09.webp",
       "images/miumiu-olive-crossbody-bag-10.webp",
       "images/miumiu-olive-crossbody-bag-11.webp"
-
     ],
     "description": "Miu Miu F/W 1999 olive green crossbody bag. It features an adjustable technical fabric shoulder strap, small front pocket, velcro closure and the back dark green mesh pocket.",
     "measurements": { "width": "18cm", "height": "22cm", "depth": "5cm"},
     "type": "product",
-    "purchaseLinks": null
+    "purchaseLinks": { "VINTED": "https://www.vinted.it/", "VESTIAIRE COLLECTIVE": "https://it.vestiairecollective.com/donna-borse/borse/miu-miu/borsa-a-mano-miu-miu-verde-vinile-58869429.shtml/" }
   },
   {
     "id": "102",
@@ -70,10 +69,10 @@
       "images/robertocavalli-leopard-dress-silk-07.webp",
       "images/robertocavalli-leopard-dress-silk-08.webp",
       "images/robertocavalli-leopard-dress-silk-09.webp",
-      "images/robertocavalli-leopard-dress-silk-10.webp",
-      "images/robertocavalli-leopard-dress-silk-11.webp",
-      "images/robertocavalli-leopard-dress-silk-12.webp",
-      "images/robertocavalli-leopard-dress-silk-13.webp"
+      "images/robertocavalli-leopard-dress-silk-010.webp",
+      "images/robertocavalli-leopard-dress-silk-011.webp",
+      "images/robertocavalli-leopard-dress-silk-012.webp",
+      "images/robertocavalli-leopard-dress-silk-013.webp"
     ],
     "description": "Roberto Cavalli S/S 2002 leopard delavé print silk dress.",
     "measurements": { 
@@ -82,7 +81,7 @@
       "length": "..."
     },
     "type": "product",
-    "purchaseLinks": { "VINTED": "https://www.vinted.it/", "VESTIAIRE COLLECTIVE": "https://www.vestiairecollective.com/" }
+    "purchaseLinks": { "VINTED": "https://www.vinted.it/", "VESTIAIRE COLLECTIVE": "https://it.vestiairecollective.com/donna-abbigliamento/abiti/roberto-cavalli/abiti-roberto-cavalli-marrone-seta-58669919.shtml/" }
   },
   {
     "id": "104",
@@ -178,8 +177,8 @@
       "waist": "...", 
       "length": "..."
     },
-    "type": "product",
-    "purchaseLinks": { "VINTED": "https://www.vinted.it/", "VESTIAIRE COLLECTIVE": "https://www.vestiairecollective.com/" }
+    "type": "archive",
+    "purchaseLinks": null
   },
   {
     "id": "107",
@@ -238,7 +237,7 @@
       "length": "..."
     },
     "type": "product",
-    "purchaseLinks": { "VINTED": "https://www.vinted.it/", "VESTIAIRE COLLECTIVE": "https://www.vestiairecollective.com/" }
+    "purchaseLinks": { "VINTED": "https://www.vinted.it/", "VESTIAIRE COLLECTIVE": "https://it.vestiairecollective.com/donna-abbigliamento/pantaloni/roberto-cavalli/pantaloni-roberto-cavalli-altro-cotone-56964150.shtml/" }
   },
   {
     "id": "109",
@@ -297,8 +296,8 @@
       "waist": "...", 
       "length": "..."
     },
-    "type": "product",
-    "purchaseLinks": { "VINTED": "https://www.vinted.it/", "VESTIAIRE COLLECTIVE": "https://www.vestiairecollective.com/" }
+    "type": "archive",
+    "purchaseLinks": null
   },
   {
     "id": "111",
@@ -478,12 +477,12 @@
       "waist": "...", 
       "length": "..."
     },
-    "type": "product",
-    "purchaseLinks": { "VINTED": "https://www.vinted.it/", "VESTIAIRE COLLECTIVE": "https://www.vestiairecollective.com/" }
+    "type": "archive",
+    "purchaseLinks": null
   },
   {
     "id": "117",
-    "name": "Roberto Cavalli F/W 2001 black cocodrile pants",
+    "name": "Roberto Cavalli F/W 2001 dark cocodrile pants",
     "brand": "Roberto Cavalli",
     "category": "pants",
     "color": "black",
@@ -492,10 +491,10 @@
     "condition": "excellent",
     "material": "cotton",
     "images": [
-      "images/NOME_FOTO_1.jpg",
-      "images/NOME_FOTO_2.jpg"
+      "images/robertocavalli-dark-cocodrile-pants-01.webp",
+      "images/robertocavalli-dark-cocodrile-pants-02.webp"
     ],
-    "description": "Roberto Cavalli F/W 2001 black crocodile pants.",
+    "description": "Roberto Cavalli F/W 2001 dark crocodile pants.",
     "measurements": { 
       "chest": "...", 
       "waist": "...", 
@@ -506,7 +505,7 @@
   },
   {
     "id": "118",
-    "name": "Roberto Cavalli F/W 2001 green crocodile pants",
+    "name": "Roberto Cavalli F/W 2001 army crocodile pants",
     "brand": "Roberto Cavalli",
     "category": "pants",
     "color": "green",
@@ -515,10 +514,10 @@
     "condition": "excellent",
     "material": "cotton",
     "images": [
-      "images/NOME_FOTO_1.jpg",
-      "images/NOME_FOTO_2.jpg"
+      "images/robertocavalli-army-cocodrile-pants-01.webp",
+      "images/robertocavalli-army-cocodrile-pants-02.webp"
     ],
-    "description": "Roberto Cavalli F/W 2001 green olive crocodile pants.",
+    "description": "Roberto Cavalli F/W 2001 army olive crocodile pants.",
     "measurements": { 
       "chest": "...", 
       "waist": "...", 
@@ -529,7 +528,7 @@
   },
   {
     "id": "119",
-    "name": "Roberto Cavalli F/W 2001 brown crocodile pants",
+    "name": "Roberto Cavalli F/W 2001 sand crocodile pants",
     "brand": "Roberto Cavalli",
     "category": "pants",
     "color": "brown",
@@ -538,10 +537,10 @@
     "condition": "excellent",
     "material": "cotton",
     "images": [
-      "images/NOME_FOTO_1.jpg",
-      "images/NOME_FOTO_2.jpg"
+      "images/robertocavalli-sand-cocodrile-pants-01.webp",
+      "images/robertocavalli-sand-cocodrile-pants-02.webp"
     ],
-    "description": "Roberto Cavalli F/W 2001 brown crocodile pants.",
+    "description": "Roberto Cavalli F/W 2001 sand crocodile pants.",
     "measurements": { 
       "chest": "...", 
       "waist": "...", 
@@ -583,7 +582,7 @@
       "length": "..."
     },
     "type": "product",
-    "purchaseLinks": { "VINTED": "https://www.vinted.it/", "VESTIAIRE COLLECTIVE": "https://www.vestiairecollective.com/" }
+    "purchaseLinks": { "VINTED": "https://www.vinted.it/", "VESTIAIRE COLLECTIVE": "https://it.vestiairecollective.com/donna-abbigliamento/abiti/prada/abiti-prada-rosa-seta-56198294.shtml/" }
   },
   {
     "id": "121",
@@ -621,7 +620,7 @@
       "length": "..."
     },
     "type": "product",
-    "purchaseLinks": { "VINTED": "https://www.vinted.it/", "VESTIAIRE COLLECTIVE": "https://www.vestiairecollective.com/" }
+    "purchaseLinks": { "VINTED": "https://www.vinted.it/", "VESTIAIRE COLLECTIVE": "https://it.vestiairecollective.com/donna-abbigliamento/top/dior/t-shirt-e-camicie-dior-nero-viscosa-48051890.shtml/" }
   }, 
   {
     "id": "122",
@@ -747,7 +746,7 @@
       "images/miumiu-cardigan-09.webp",
       "images/miumiu-cardigan-10.webp"
     ],
-    "description": "Mis Miu S/S 1997 cardigan with eyelet hook closure and neck string detail. Featuring ruffles on the ends of the sleeves and bottom",
+    "description": "Miu Miu S/S 1997 cardigan with eyelet hook closure and neck string detail. Featuring ruffles on the ends of the sleeves and bottom",
     "measurements": { 
       "chest": "...", 
       "waist": "...", 
@@ -854,8 +853,8 @@
       "waist": "...", 
       "length": "..."
     },
-    "type": "product",
-    "purchaseLinks": { "VINTED": "https://www.vinted.it/", "VESTIAIRE COLLECTIVE": "https://www.vestiairecollective.com/" }
+    "type": "archive",
+    "purchaseLinks": null
   },
   {
     "id": "129",
@@ -922,7 +921,7 @@
       "length": "..."
     },
     "type": "product",
-    "purchaseLinks": { "VINTED": "https://www.vinted.it/", "VESTIAIRE COLLECTIVE": "https://www.vestiairecollective.com/" }
+    "purchaseLinks": { "VINTED": "https://www.vinted.it/", "VESTIAIRE COLLECTIVE": "https://it.vestiairecollective.com/donna-abbigliamento/top/roberto-cavalli/t-shirt-e-camicie-roberto-cavalli-beige-seta-54098811.shtml/" }
   },
   {
     "id": "131",
@@ -1019,7 +1018,7 @@
       "length": "..."
     },
     "type": "product",
-    "purchaseLinks": { "VINTED": "https://www.vinted.it/", "VESTIAIRE COLLECTIVE": "https://www.vestiairecollective.com/" }
+    "purchaseLinks": { "VINTED": "https://www.vinted.it/", "VESTIAIRE COLLECTIVE": "https://it.vestiairecollective.com/donna-abbigliamento/abiti/versace/abiti-versace-rosso-poliestere-52495361.shtml" }
   },
   {
     "id": "134",
@@ -1109,8 +1108,8 @@
       "waist": "...", 
       "length": "..."
     },
-    "type": "product",
-    "purchaseLinks": { "VINTED": "https://www.vinted.it/", "VESTIAIRE COLLECTIVE": "https://www.vestiairecollective.com/" }
+    "type": "archive",
+    "purchaseLinks": null
   },
   {
     "id": "137",
@@ -1207,7 +1206,7 @@
       "length": "..."
     },
     "type": "product",
-    "purchaseLinks": { "VINTED": "https://www.vinted.it/", "VESTIAIRE COLLECTIVE": "https://www.vestiairecollective.com/" }
+    "purchaseLinks": { "VINTED": "https://www.vinted.it/", "VESTIAIRE COLLECTIVE": "https://it.vestiairecollective.com/donna-abbigliamento/cappotti/jean-paul-gaultier/cappotti-jean-paul-gaultier-viola-seta-52436613.shtml/" }
   },
   {
     "id": "140",
@@ -1327,7 +1326,7 @@
       "length": "..."
     },
     "type": "product",
-    "purchaseLinks": { "VINTED": "https://www.vinted.it/", "VESTIAIRE COLLECTIVE": "https://www.vestiairecollective.com/" }
+    "purchaseLinks": { "VINTED": "https://www.vinted.it/", "VESTIAIRE COLLECTIVE": "https://it.vestiairecollective.com/donna-scarpe/scarpette/miu-miu/scarpe-col-tacco-miu-miu-viola-gomma-47791302.shtml/" }
   },
   {
     "id": "144",
@@ -1416,7 +1415,7 @@
       "length": "..."
     },
     "type": "product",
-    "purchaseLinks": { "VINTED": "https://www.vinted.it/", "VESTIAIRE COLLECTIVE": "https://www.vestiairecollective.com/" }
+    "purchaseLinks": { "VINTED": "https://www.vinted.it/", "VESTIAIRE COLLECTIVE": "https://it.vestiairecollective.com/donna-abbigliamento/top/roberto-cavalli/t-shirt-e-camicie-roberto-cavalli-multicolore-cachemire-52573818.shtml/" }
   },
   {
     "id": "147",
@@ -1446,7 +1445,7 @@
       "length": "..."
     },
     "type": "product",
-    "purchaseLinks": { "VINTED": "https://www.vinted.it/", "VESTIAIRE COLLECTIVE": "https://www.vestiairecollective.com/" }
+    "purchaseLinks": { "VINTED": "https://www.vinted.it/", "VESTIAIRE COLLECTIVE": "https://it.vestiairecollective.com/uomo-abbigliamento/pantaloni/helmut-lang/pantaloni-helmut-lang-nero-lana-52191196.shtml/" }
   },
   {
     "id": "148",
@@ -1479,7 +1478,7 @@
       "length": "..."
     },
     "type": "product",
-    "purchaseLinks": null
+    "purchaseLinks": { "VINTED": "https://www.vinted.it/", "VESTIAIRE COLLECTIVE": "https://it.vestiairecollective.com/donna-abbigliamento/giacche/dolce-gabbana/giacca-giubbotto-dolce-gabbana-multicolore-seta-52492738.shtml/" }
   },
   {
     "id": "149",
@@ -1514,8 +1513,8 @@
       "waist": "...", 
       "length": "..."
     },
-    "type": "product",
-    "purchaseLinks": { "VINTED": "https://www.vinted.it/", "VESTIAIRE COLLECTIVE": "https://www.vestiairecollective.com/" }
+    "type": "archive",
+    "purchaseLinks": null
   },
   {
     "id": "150",
@@ -1550,8 +1549,8 @@
       "waist": "...", 
       "length": "..."
     },
-    "type": "product",
-    "purchaseLinks": { "VINTED": "https://www.vinted.it/", "VESTIAIRE COLLECTIVE": "https://www.vestiairecollective.com/" }
+    "type": "archive",
+    "purchaseLinks": null
   },
   {
     "id": "151",
@@ -1619,33 +1618,10 @@
       "depth": "..."
     },
     "type": "product",
-    "purchaseLinks": { "VINTED": "https://www.vinted.it/", "VESTIAIRE COLLECTIVE": "https://www.vestiairecollective.com/" }
+    "purchaseLinks": { "VINTED": "https://www.vinted.it/", "VESTIAIRE COLLECTIVE": "https://it.vestiairecollective.com/donna-borse/borse/miu-miu/borsa-a-mano-miu-miu-verde-pelle-43911820.shtml/" }
   },
   {
     "id": "153",
-    "name": "Roberto Cavalli F/W 2001 cocrodile black pants",
-    "brand": "Roberto Cavalli",
-    "category": "pants",
-    "color": "black",
-    "size": "M",
-    "year": 2001,
-    "condition": "excellent",
-    "material": "cotton",
-    "images": [
-      "images/NOME_FOTO_1.jpg",
-      "images/NOME_FOTO_2.jpg"
-    ],
-    "description": "Roberto Cavalli F/W 2001 crocodile black pants, five pockets and zip closure at the front.",
-    "measurements": { 
-      "chest": "...", 
-      "waist": "...", 
-      "length": "..."
-    },
-    "type": "archive",
-    "purchaseLinks": null
-  },
-  {
-    "id": "154",
     "name": "Dolce & Gabbana F/W 1989 flowers handmade wool dress",
     "brand": "Dolce & Gabbana",
     "category": "dress",
@@ -1675,7 +1651,7 @@
     "purchaseLinks": null
   },
   {
-    "id": "155",
+    "id": "154",
     "name": "Roberto Cavalli F/W 2000 tiger print long-sleeved wool knit cardigan ",
     "brand": "Roberto Cavalli",
     "category": "cardigan",
@@ -1706,7 +1682,7 @@
     "purchaseLinks": null
   },
   {
-    "id": "156",
+    "id": "155",
     "name": "Helmut Lang F/W 1998 padded hooded jacket",
     "brand": "Helmut Lang",
     "category": "jackets",
@@ -1737,7 +1713,7 @@
     "purchaseLinks": null
   },
   {
-    "id": "157",
+    "id": "156",
     "name": "Prada Sport Linea Rossa F/W 1999 black dyed kid fur nylon vest",
     "brand": "Prada Sport",
     "category": "jackets",
@@ -1777,7 +1753,7 @@
     "purchaseLinks": { "VINTED": "https://www.vinted.it/", "VESTIAIRE COLLECTIVE": "https://www.vestiairecollective.com/" }
   },
   {
-    "id": "158",
+    "id": "157",
     "name": "Jean Paul Gaultier S/S 2005 arabic print mesh long sleeve",
     "brand": "Jean Paul Gaultier",
     "category": "long-sleeves shirt",
@@ -1814,10 +1790,10 @@
       "length": "..."
     },
     "type": "product",
-    "purchaseLinks": { "VINTED": "https://www.vinted.it/", "VESTIAIRE COLLECTIVE": "https://www.vestiairecollective.com/" }
+    "purchaseLinks": { "VINTED": "https://www.vinted.it/", "VESTIAIRE COLLECTIVE": "https://it.vestiairecollective.com/donna-abbigliamento/top/jean-paul-gaultier/t-shirt-e-camicie-jean-paul-gaultier-beige-poliammide-34016823.shtml/" }
   },
   {
-    "id": "159",
+    "id": "158",
     "name": "Roberto Cavalli F/W 2003 midi skirt made of burnt-effect eroded leather",
     "brand": "Roberto Cavalli",
     "category": "skirt",
@@ -1855,7 +1831,7 @@
     "purchaseLinks": null
   },
   {
-    "id": "160",
+    "id": "159",
     "name": "Dolce & Gabbana F/W 2003 tornado zip turtleneck",
     "brand": "Dolce & Gabbana",
     "category": "sweater",
@@ -1892,7 +1868,7 @@
     "purchaseLinks": null
   },
   {
-    "id": "161",
+    "id": "160",
     "name": "Prada Sport Linea Rossa early 2000 techwear bowling nylon bag",
     "brand": "Prada Sport",
     "category": "bags",
@@ -1930,7 +1906,7 @@
     "purchaseLinks": { "VINTED": "https://www.vinted.it/", "VESTIAIRE COLLECTIVE": "https://www.vestiairecollective.com/" }
   },
   {
-    "id": "162",
+    "id": "161",
     "name": "Jean Paul Gaultier S/S 1995 'Virgin and Child surrounding by Angels' set",
     "brand": "Jean Paul Gaultier",
     "category": "set",
@@ -1969,7 +1945,7 @@
     "purchaseLinks": null
   },
   {
-    "id": "163",
+    "id": "162",
     "name": "Dolce & Gabbana S/S 1992 black chenille and lace boned corset bodysuit",
     "brand": "Dolce & Gabbana",
     "category": "corset",
@@ -2009,7 +1985,7 @@
     "purchaseLinks": null
   },
   {
-    "id": "164",
+    "id": "163",
     "name": "Jean Paul Gaultier F/W 1998 'Eskimo' print mesh hoodie deadstock",
     "brand": "Jean Paul Gaultier",
     "category": "hoodie",
@@ -2047,7 +2023,7 @@
     "purchaseLinks": null
   },
   {
-    "id": "165",
+    "id": "164",
     "name": "Maison Martin Margiela Resort 2012 black fringed necklace",
     "brand": "Maison Martin Margiela",
     "category": "collier",
@@ -2057,8 +2033,14 @@
     "condition": "new with box",
     "material": "viscose",
     "images": [
-      "images/NOME_FOTO_1.jpg",
-      "images/NOME_FOTO_2.jpg"
+      "images/maisonmartinmargiela-fringed-necklace-01.webp",
+      "images/maisonmartinmargiela-fringed-necklace-02.webp",
+      "images/maisonmartinmargiela-fringed-necklace-03.webp",
+      "images/maisonmartinmargiela-fringed-necklace-04.webp",
+      "images/maisonmartinmargiela-fringed-necklace-05.webp",
+      "images/maisonmartinmargiela-fringed-necklace-06.webp",
+      "images/maisonmartinmargiela-fringed-necklace-07.webp",
+      "images/maisonmartinmargiela-fringed-necklace-08.webp"
     ],
     "description": "Maison Martin Margiela Resort 2012 black fringed necklace, featuring a back tie fastening that consent an adjustable fit. Margiela Resort Collection distinguish for cascades of silky fringe on collars or waistcoats that echoed feathered boas. The collier is a unique piece of elegance and sophistication.",
     "measurements": { 
@@ -2070,7 +2052,7 @@
     "purchaseLinks": null
   },
   {
-    "id": "166",
+    "id": "165",
     "name": "Roberto Cavalli F/W 1999 blue furry cow print pants",
     "brand": "Roberto Cavalli",
     "category": "pants",
@@ -2080,8 +2062,17 @@
     "condition": "excellent",
     "material": "cotton",
     "images": [
-      "images/NOME_FOTO_1.jpg",
-      "images/NOME_FOTO_2.jpg"
+      "images/robertocavalli-furry-cow-print-pants-01.webp",
+      "images/robertocavalli-furry-cow-print-pants-02.webp",
+      "images/robertocavalli-furry-cow-print-pants-03.webp",
+      "images/robertocavalli-furry-cow-print-pants-04.webp",
+      "images/robertocavalli-furry-cow-print-pants-05.webp",
+      "images/robertocavalli-furry-cow-print-pants-06.webp",
+      "images/robertocavalli-furry-cow-print-pants-07.webp",
+      "images/robertocavalli-furry-cow-print-pants-08.webp",
+      "images/robertocavalli-furry-cow-print-pants-09.webp",
+      "images/robertocavalli-furry-cow-print-pants-10.webp",
+      "images/robertocavalli-furry-cow-print-pants-11.webp"
     ],
     "description": "Roberto Cavalli F/W 1999 blue furry cow print pants, five pockets and zip closure at front. Presented on the runway in a brown color, this blue version is more rare.",
     "measurements": { 
@@ -2093,7 +2084,7 @@
     "purchaseLinks": null
   },
   {
-    "id": "167",
+    "id": "166",
     "name": "D&G F/W 2004 'Sex Is My Favourite Business' set",
     "brand": "D&G",
     "category": "set",
@@ -2103,8 +2094,19 @@
     "condition": "excellent",
     "material": "cotton",
     "images": [
-      "images/NOME_FOTO_1.jpg",
-      "images/NOME_FOTO_2.jpg"
+      "images/d&g-sex-is-my-favourite-business-set-01.webp",
+      "images/d&g-sex-is-my-favourite-business-set-02.webp",
+      "images/d&g-sex-is-my-favourite-business-set-03.webp",
+      "images/d&g-sex-is-my-favourite-business-set-04.webp",
+      "images/d&g-sex-is-my-favourite-business-set-05.webp",
+      "images/d&g-sex-is-my-favourite-business-set-06.webp",
+      "images/d&g-sex-is-my-favourite-business-set-07.webp",
+      "images/d&g-sex-is-my-favourite-business-set-08.webp",
+      "images/d&g-sex-is-my-favourite-business-set-09.webp",
+      "images/d&g-sex-is-my-favourite-business-set-10.webp",
+      "images/d&g-sex-is-my-favourite-business-set-11.webp",
+      "images/d&g-sex-is-my-favourite-business-set-12.webp",
+      "images/d&g-sex-is-my-favourite-business-set-13.webp"
     ],
     "description": "D&G F/W 2004 long-sleeve top and distressed denim mini skirt set with the iconic 'Sex Is My Favourite Business' graphic.",
     "measurements": { 
@@ -2116,7 +2118,7 @@
     "purchaseLinks": { "VINTED": "https://www.vinted.it/", "VESTIAIRE COLLECTIVE": "https://www.vestiairecollective.com/" }
   },
   {
-    "id": "168",
+    "id": "167",
     "name": "Jean Paul Gaultier F/W 2000 Mondrian colorblock patchwork sheer mesh top.",
     "brand": "Jean Paul Gaultier",
     "category": "top",
@@ -2126,8 +2128,17 @@
     "condition": "excellent",
     "material": "nylon",
     "images": [
-      "images/NOME_FOTO_1.jpg",
-      "images/NOME_FOTO_2.jpg"
+      "images/jeanpaulgaultier-mondrian-mesh-top-01.webp",
+      "images/jeanpaulgaultier-mondrian-mesh-top-02.webp",
+      "images/jeanpaulgaultier-mondrian-mesh-top-03.webp",
+      "images/jeanpaulgaultier-mondrian-mesh-top-04.webp",
+      "images/jeanpaulgaultier-mondrian-mesh-top-05.webp",
+      "images/jeanpaulgaultier-mondrian-mesh-top-06.webp",
+      "images/jeanpaulgaultier-mondrian-mesh-top-07.webp",
+      "images/jeanpaulgaultier-mondrian-mesh-top-08.webp",
+      "images/jeanpaulgaultier-mondrian-mesh-top-09.webp",
+      "images/jeanpaulgaultier-mondrian-mesh-top-10.webp",
+      "images/jeanpaulgaultier-mondrian-mesh-top-11.webp"
     ],
     "description": "Jean Paul Gaultier F/W 2000 Mondrian colorblock patchwork sheer mesh top. Stretch mesh in a variety of lovely colors, patchwork pieced in a Mondrian manner. Contrasting black seams in fuzzy wool. Made in Italy.",
     "measurements": { 
@@ -2139,7 +2150,7 @@
     "purchaseLinks": { "VINTED": "https://www.vinted.it/", "VESTIAIRE COLLECTIVE": "https://www.vestiairecollective.com/" }
   },
   {
-    "id": "169",
+    "id": "168",
     "name": "Miu Miu S/S 1999 red nylon waist bag",
     "brand": "Miu Miu",
     "category": "bags",
@@ -2149,8 +2160,18 @@
     "condition": "new with tag",
     "material": "nylon",
     "images": [
-      "images/NOME_FOTO_1.jpg",
-      "images/NOME_FOTO_2.jpg"
+      "images/miumiu-red-waist-bag-01.webp",
+      "images/miumiu-red-waist-bag-02.webp",
+      "images/miumiu-red-waist-bag-03.webp",
+      "images/miumiu-red-waist-bag-04.webp",
+      "images/miumiu-red-waist-bag-05.webp",
+      "images/miumiu-red-waist-bag-06.webp",
+      "images/miumiu-red-waist-bag-07.webp",
+      "images/miumiu-red-waist-bag-08.webp",
+      "images/miumiu-red-waist-bag-09.webp",
+      "images/miumiu-red-waist-bag-10.webp",
+      "images/miumiu-red-waist-bag-11.webp",
+      "images/miumiu-red-waist-bag-12.webp"
     ],
     "description": "Miu Miu S/S 1999 red nylon waist bag deadstock. Presented in the runway show in different colours and versions it has two compartments and adjustable velcro fastener, allowing it to fit any size. Designed with a red nylon surface and synthetic honeycomb backing, the bag has a distintive appearance. Lightweight and adaptable, it is perfect for everyday use. A meticulous and avant-garde creation combining innovative textures. Embossed logo on the front. The bag still has tags.",
     "measurements": { 
@@ -2162,7 +2183,7 @@
     "purchaseLinks": null
   },
   {
-    "id": "170",
+    "id": "169",
     "name": "D&G S/S 2004 strappy bondage corset suit",
     "brand": "D&G",
     "category": "set",
@@ -2172,8 +2193,19 @@
     "condition": "excellent",
     "material": "cotton",
     "images": [
-      "images/NOME_FOTO_1.jpg",
-      "images/NOME_FOTO_2.jpg"
+      "images/dolcegabbana-bondage-set-01.webp",
+      "images/dolcegabbana-bondage-set-02.webp",
+      "images/dolcegabbana-bondage-set-03.webp",
+      "images/dolcegabbana-bondage-set-04.webp",
+      "images/dolcegabbana-bondage-set-05.webp",
+      "images/dolcegabbana-bondage-set-06.webp",
+      "images/dolcegabbana-bondage-set-07.webp",
+      "images/dolcegabbana-bondage-set-08.webp",
+      "images/dolcegabbana-bondage-set-09.webp",
+      "images/dolcegabbana-bondage-set-10.webp",
+      "images/dolcegabbana-bondage-set-11.webp",
+      "images/dolcegabbana-bondage-set-12.webp",
+      "images/dolcegabbana-bondage-set-13.webp"
     ],
     "description": "D&G S/S 2004 scrappy bondage corset suit. Textured corset suit cut in cotton twill, lace, rib and pointelle with built-in boned corset bodice creates a sexy silhouette. Snap front with rivets and side lace-up detailing creates an easy-yet corset. Seamed bust cups with lace trim add to the lingerie-inspired style. Present in the runway show in different versions.",
     "measurements": { 
@@ -2185,7 +2217,7 @@
     "purchaseLinks": null
   },
   {
-    "id": "171",
+    "id": "170",
     "name": "90s Claude Montana black wool with asymmetrical fur coat",
     "brand": "Claude Montana",
     "category": "coat",
@@ -2195,8 +2227,14 @@
     "condition": "excellent",
     "material": "wool",
     "images": [
-      "images/NOME_FOTO_1.jpg",
-      "images/NOME_FOTO_2.jpg"
+      "images/claudemontana-wool-asymmetrical-fur.coat-01.webp",
+      "images/claudemontana-wool-asymmetrical-fur.coat-02.webp",
+      "images/claudemontana-wool-asymmetrical-fur.coat-03.webp",
+      "images/claudemontana-wool-asymmetrical-fur.coat-04.webp",
+      "images/claudemontana-wool-asymmetrical-fur.coat-05.webp",
+      "images/claudemontana-wool-asymmetrical-fur.coat-06.webp",
+      "images/claudemontana-wool-asymmetrical-fur.coat-07.webp",
+      "images/claudemontana-wool-asymmetrical-fur.coat-08.webp"
     ],
     "description": "90s Claude Montana Paris black wool with asymmetrical fur coat. Single-breasted closure with visible buttons and front patch pockets with flap.",
     "measurements": { 
@@ -2208,7 +2246,7 @@
     "purchaseLinks": null
   },
   {
-    "id": "172",
+    "id": "171",
     "name": "Jean Paul Gaultier F/W 2003 bondage parachute long-sleeve shirt",
     "brand": "Jean Paul Gaultier",
     "category": "long-sleeves shirt",
@@ -2218,8 +2256,17 @@
     "condition": "excellent",
     "material": "cotton",
     "images": [
-      "images/NOME_FOTO_1.jpg",
-      "images/NOME_FOTO_2.jpg"
+      "images/jeanpaulgaultier-bondage-long-sleeve-shirt-01.webp",
+      "images/jeanpaulgaultier-bondage-long-sleeve-shirt-02.webp",
+      "images/jeanpaulgaultier-bondage-long-sleeve-shirt-03.webp",
+      "images/jeanpaulgaultier-bondage-long-sleeve-shirt-04.webp",
+      "images/jeanpaulgaultier-bondage-long-sleeve-shirt-05.webp",
+      "images/jeanpaulgaultier-bondage-long-sleeve-shirt-06.webp",
+      "images/jeanpaulgaultier-bondage-long-sleeve-shirt-07.webp",
+      "images/jeanpaulgaultier-bondage-long-sleeve-shirt-08.webp",
+      "images/jeanpaulgaultier-bondage-long-sleeve-shirt-09.webp",
+      "images/jeanpaulgaultier-bondage-long-sleeve-shirt-10.webp",
+      "images/jeanpaulgaultier-bondage-long-sleeve-shirt-11.webp"
     ],
     "description": "Jean Paul Gaultier F/W 2003 bondage parachute long-sleeve shirt. Intersected straps all over it, adjustable with a metallic button. Small Gaultier logo on the back. Double paneled shoulders. Amazing brown color, Made in Italy. ",
     "measurements": { 
@@ -2231,7 +2278,7 @@
     "purchaseLinks": null
   },
   {
-    "id": "173",
+    "id": "172",
     "name": "MM6 F/W 2005-06 shoulder bag with five detachable cargo pockets",
     "brand": "MM6",
     "category": "bags",
@@ -2241,8 +2288,19 @@
     "condition": "excellent condition",
     "material": "leather",
     "images": [
-      "images/NOME_FOTO_1.jpg",
-      "images/NOME_FOTO_2.jpg"
+      "images/maisonmartinmargiela-shoulder-bag-pockets-01.webp",
+      "images/maisonmartinmargiela-shoulder-bag-pockets-02.webp",
+      "images/maisonmartinmargiela-shoulder-bag-pockets-03.webp",
+      "images/maisonmartinmargiela-shoulder-bag-pockets-04.webp",
+      "images/maisonmartinmargiela-shoulder-bag-pockets-05.webp",
+      "images/maisonmartinmargiela-shoulder-bag-pockets-06.webp",
+      "images/maisonmartinmargiela-shoulder-bag-pockets-07.webp",
+      "images/maisonmartinmargiela-shoulder-bag-pockets-08.webp",
+      "images/maisonmartinmargiela-shoulder-bag-pockets-09.webp",
+      "images/maisonmartinmargiela-shoulder-bag-pockets-10.webp",
+      "images/maisonmartinmargiela-shoulder-bag-pockets-11.webp",
+      "images/maisonmartinmargiela-shoulder-bag-pockets-12.webp",
+      "images/maisonmartinmargiela-shoulder-bag-pockets-13.webp"
     ],
     "description": "Maison Martin Margiela MM6 F/W 2005-2006 shoulder bag with five detachable cargo pockets in dark brown leather. Made in Italy.",
     "measurements": { 
@@ -2254,7 +2312,7 @@
     "purchaseLinks": null
   },
   {
-    "id": "174",
+    "id": "173",
     "name": "Roberto Cavalli F/W 2001 oriental carpet print pants",
     "brand": "Roberto Cavalli",
     "category": "pants",
@@ -2264,8 +2322,13 @@
     "condition": "excellent",
     "material": "cotton",
     "images": [
-      "images/NOME_FOTO_1.jpg",
-      "images/NOME_FOTO_2.jpg"
+      "images/robertocavalli-oriental-carpet-pants-01.webp",
+      "images/robertocavalli-oriental-carpet-pants-02.webp",
+      "images/robertocavalli-oriental-carpet-pants-03.webp",
+      "images/robertocavalli-oriental-carpet-pants-04.webp",
+      "images/robertocavalli-oriental-carpet-pants-05.webp",
+      "images/robertocavalli-oriental-carpet-pants-06.webp",
+      "images/robertocavalli-oriental-carpet-pants-07.webp"
     ],
     "description": "Roberto Cavalli F/W 2001 oriental carpet print pants with gold glitters details, five pockets and zip closure at front.",
     "measurements": { 
@@ -2277,7 +2340,7 @@
     "purchaseLinks": null
   },
   {
-    "id": "175",
+    "id": "174",
     "name": "Helmut Lang F/W 1999 Astro jacket",
     "brand": "Helmut Lang",
     "category": "jackets",
@@ -2287,8 +2350,14 @@
     "condition": "excellent",
     "material": "cotton",
     "images": [
-      "images/NOME_FOTO_1.jpg",
-      "images/NOME_FOTO_2.jpg"
+      "images/helmutlang-astro-jacket-01.webp",
+      "images/helmutlang-astro-jacket-02.webp",
+      "images/helmutlang-astro-jacket-03.webp",
+      "images/helmutlang-astro-jacket-04.webp",
+      "images/helmutlang-astro-jacket-05.webp",
+      "images/helmutlang-astro-jacket-06.webp",
+      "images/helmutlang-astro-jacket-07.webp",
+      "images/helmutlang-astro-jacket-08.webp"
     ],
     "description": "Helmut Lang F/W 1999 Astro jacket. Expertly designed by Helmut Lang, this iconic Astro jacket from the 1999 runway collection is crafted in light tan cotton and features a detachable faux fur collar. The jacket is quilted and lined with a concealed interior pocket. The collar has wire at the interior allowing you to lift the collar or to fold it down; it additionally features a drawstring pull and a veltro tab at the front the collar. This coat has numerous details including vertical pockets, zippers at the wrists.",
     "measurements": { 
@@ -2300,7 +2369,7 @@
     "purchaseLinks": null
   },
   {
-    "id": "176",
+    "id": "175",
     "name": "Moschino S/S 2000 set hand-painted canvas",
     "brand": "Moschino",
     "category": "set",
@@ -2310,8 +2379,18 @@
     "condition": "excellent",
     "material": "linen",
     "images": [
-      "images/NOME_FOTO_1.jpg",
-      "images/NOME_FOTO_2.jpg"
+      "images/moschino-set-tailleur-skirt-01.webp",
+      "images/moschino-set-tailleur-skirt-02.webp",
+      "images/moschino-set-tailleur-skirt-03.webp",
+      "images/moschino-set-tailleur-skirt-04.webp",
+      "images/moschino-set-tailleur-skirt-05.webp",
+      "images/moschino-set-tailleur-skirt-06.webp",
+      "images/moschino-set-tailleur-skirt-07.webp",
+      "images/moschino-set-tailleur-skirt-08.webp",
+      "images/moschino-set-tailleur-skirt-09.webp",
+      "images/moschino-set-tailleur-skirt-10.webp",
+      "images/moschino-set-tailleur-skirt-11.webp",
+      "images/moschino-set-tailleur-skirt-12.webp"
     ],
     "description": "Moschino S/S 2000 jacket and skirt, the amazing set is made of hand-painted canvas. It's enriched with details such as fringes and flower-shaped sequins. A perfect example of Moschino's exuberant creativity and playful style. The runway background is the motif of the suit print.",
     "measurements": { 
@@ -2320,10 +2399,10 @@
       "length": "..."
     },
     "type": "product",
-    "purchaseLinks": { "VINTED": "https://www.vinted.it/", "VESTIAIRE COLLECTIVE": "https://www.vestiairecollective.com/" }
+    "purchaseLinks": { "VINTED": "https://www.vinted.it/", "VESTIAIRE COLLECTIVE": "https://it.vestiairecollective.com/donna-abbigliamento/giacche/moschino/giacca-giubbotto-moschino-altro-cotone-44144489.shtml/" }
   },
   {
-    "id": "177",
+    "id": "176",
     "name": "Maison Martin Margiela F/W 2000 Artisanal black leather necklace",
     "brand": "Maison Martin Margiela",
     "category": "collier",
@@ -2333,8 +2412,16 @@
     "condition": "excellent",
     "material": "leather",
     "images": [
-      "images/NOME_FOTO_1.jpg",
-      "images/NOME_FOTO_2.jpg"
+      "images/maisonmartinmargiela-leather-necklace-01.webp",
+      "images/maisonmartinmargiela-leather-necklace-02.webp",
+      "images/maisonmartinmargiela-leather-necklace-03.webp",
+      "images/maisonmartinmargiela-leather-necklace-04.webp",
+      "images/maisonmartinmargiela-leather-necklace-05.webp",
+      "images/maisonmartinmargiela-leather-necklace-06.webp",
+      "images/maisonmartinmargiela-leather-necklace-07.webp",
+      "images/maisonmartinmargiela-leather-necklace-08.webp",
+      "images/maisonmartinmargiela-leather-necklace-09.webp",
+      "images/maisonmartinmargiela-leather-necklace-10.webp"
     ],
     "description": "Maison Martin Margiela F/W 2000 Artisanal 'white label' black leather necklace featuring a hook-and-eye closure and an adjustable fit.",
     "measurements": { 
@@ -2346,7 +2433,7 @@
     "purchaseLinks": null
   },
   {
-    "id": "178",
+    "id": "177",
     "name": "Dsquared2 S/S 2004 pink denim bustier top",
     "brand": "Dsquared2",
     "category": "corset",
@@ -2356,8 +2443,13 @@
     "condition": "good",
     "material": "cotton",
     "images": [
-      "images/NOME_FOTO_1.jpg",
-      "images/NOME_FOTO_2.jpg"
+      "images/dsquared2-pink-denim-bustier-top-01.webp",
+      "images/dsquared2-pink-denim-bustier-top-02.webp",
+      "images/dsquared2-pink-denim-bustier-top-03.webp",
+      "images/dsquared2-pink-denim-bustier-top-04.webp",
+      "images/dsquared2-pink-denim-bustier-top-05.webp",
+      "images/dsquared2-pink-denim-bustier-top-06.webp",
+      "images/dsquared2-pink-denim-bustier-top-07.webp"
     ],
     "description": "Dsquared2 S/S 2004 pink denim bustier top. Sexy and rare top in pink strapless denim bustier/corset style! Two large zips on the front bodice and a metal zip on the back. Two buttons on each side of the waist to adjust it.",
     "measurements": { 
@@ -2366,10 +2458,10 @@
       "length": "..."
     },
     "type": "product",
-    "purchaseLinks": { "VINTED": "https://www.vinted.it/", "VESTIAIRE COLLECTIVE": "https://www.vestiairecollective.com/" }
+    "purchaseLinks": { "VINTED": "https://www.vinted.it/", "VESTIAIRE COLLECTIVE": "https://it.vestiairecollective.com/donna-abbigliamento/top/dsquared2/t-shirt-e-camicie-dsquared2-rosa-cotone-46549771.shtml/" }
   },
   {
-    "id": "179",
+    "id": "178",
     "name": "Emporio Armani S/S 2003 orange silk waistcoat embroidered",
     "brand": "Emporio Armani",
     "category": "top",
@@ -2379,8 +2471,16 @@
     "condition": "excellent",
     "material": "silk",
     "images": [
-      "images/NOME_FOTO_1.jpg",
-      "images/NOME_FOTO_2.jpg"
+      "images/emporio-armani-silk-sequin-top-01.webp",
+      "images/emporio-armani-silk-sequin-top-02.webp",
+      "images/emporio-armani-silk-sequin-top-03.webp",
+      "images/emporio-armani-silk-sequin-top-04.webp",
+      "images/emporio-armani-silk-sequin-top-05.webp",
+      "images/emporio-armani-silk-sequin-top-06.webp",
+      "images/emporio-armani-silk-sequin-top-07.webp",
+      "images/emporio-armani-silk-sequin-top-08.webp",
+      "images/emporio-armani-silk-sequin-top-09.webp",
+      "images/emporio-armani-silk-sequin-top-10.webp"
     ],
     "description": "Emporio Armani S/S 2003 orange silk waistcoat embroidered with a cascade of sequin threads and beads. Made in Italy.",
     "measurements": { 
@@ -2389,10 +2489,10 @@
       "length": "..."
     },
     "type": "product",
-    "purchaseLinks": { "VINTED": "https://www.vinted.it/", "VESTIAIRE COLLECTIVE": "https://www.vestiairecollective.com/" }
+    "purchaseLinks": { "VINTED": "https://www.vinted.it/", "VESTIAIRE COLLECTIVE": "https://it.vestiairecollective.com/donna-abbigliamento/top/emporio-armani/t-shirt-e-camicie-emporio-armani-arancione-seta-46567053.shtml/" }
   },
   {
-    "id": "180",
+    "id": "179",
     "name": "D&G F/W 2003 combat cargo set",
     "brand": "D&G",
     "category": "set",
@@ -2415,7 +2515,7 @@
     "purchaseLinks": null
   },
   {
-    "id": "181",
+    "id": "180",
     "name": "Gucci S/S 1996 colour printed cotton straight leg pants",
     "brand": "Gucci",
     "category": "pants",
@@ -2425,8 +2525,14 @@
     "condition": "excellent",
     "material": "cotton",
     "images": [
-      "images/NOME_FOTO_1.jpg",
-      "images/NOME_FOTO_2.jpg"
+      "images/gucci-tom-ford-printed-leg-pants-01.webp",
+      "images/gucci-tom-ford-printed-leg-pants-02.webp",
+      "images/gucci-tom-ford-printed-leg-pants-03.webp",
+      "images/gucci-tom-ford-printed-leg-pants-04.webp",
+      "images/gucci-tom-ford-printed-leg-pants-05.webp",
+      "images/gucci-tom-ford-printed-leg-pants-06.webp",
+      "images/gucci-tom-ford-printed-leg-pants-07.webp",
+      "images/gucci-tom-ford-printed-leg-pants-08.webp"
     ],
     "description": "Gucci x Tom Ford S/S 1996 colour printed cotton straight leg pants. This 1970s inspired collection featured the same print in blue in the runway presentation and in the season's ad campaign, shot by Mario Testino. The trousers features different shades of blue and white watercolour print with the Gucci logo peppered throughout.",
     "measurements": { 
@@ -2438,7 +2544,7 @@
     "purchaseLinks": { "VINTED": "https://www.vinted.it/", "VESTIAIRE COLLECTIVE": "https://www.vestiairecollective.com/" }
   },
   {
-    "id": "182",
+    "id": "181",
     "name": "Junya Watanabe x Comme des Garçons S/S 2013 mesh panel T-shirt sportswear",
     "brand": "Junya Watanabe",
     "category": "T-shirt",
@@ -2448,8 +2554,12 @@
     "condition": "excellent",
     "material": "nylon",
     "images": [
-      "images/NOME_FOTO_1.jpg",
-      "images/NOME_FOTO_2.jpg"
+      "images/junya-watanabe-comme-des-garcons-tshirt-01.webp",
+      "images/junya-watanabe-comme-des-garcons-tshirt-02.webp",
+      "images/junya-watanabe-comme-des-garcons-tshirt-03.webp",
+      "images/junya-watanabe-comme-des-garcons-tshirt-04.webp",
+      "images/junya-watanabe-comme-des-garcons-tshirt-05.webp",
+      "images/junya-watanabe-comme-des-garcons-tshirt-06.webp"
     ],
     "description": "Junya Watanabe x Comme des Garçons S/S 2013 mesh panel T-shirt sportswear.",
     "measurements": { 
@@ -2458,10 +2568,10 @@
       "length": "..."
     },
     "type": "product",
-    "purchaseLinks": { "VINTED": "https://www.vinted.it/", "VESTIAIRE COLLECTIVE": "https://www.vestiairecollective.com/" }
+    "purchaseLinks": { "VINTED": "https://www.vinted.it/", "VESTIAIRE COLLECTIVE": "https://it.vestiairecollective.com/donna-abbigliamento/top/junya-watanabe/t-shirt-e-camicie-junya-watanabe-rosso-poliestere-44139512.shtml/" }
   },
   {
-    "id": "183",
+    "id": "182",
     "name": "Claude Montana for Ideal Cuir F/W 1992 high-waisted lace-up genuine lambskin skirt",
     "brand": "Claude Montana",
     "category": "skirt",
@@ -2484,7 +2594,7 @@
     "purchaseLinks": null
   },
   {
-    "id": "184",
+    "id": "183",
     "name": "D&G S/S 2003 baseball tank top",
     "brand": "D&G",
     "category": "top",
@@ -2494,8 +2604,11 @@
     "condition": "excellent",
     "material": "cotton",
     "images": [
-      "images/NOME_FOTO_1.jpg",
-      "images/NOME_FOTO_2.jpg"
+      "images/dolce&gabbana-baseball-tank-top-01.webp",
+      "images/dolce&gabbana-baseball-tank-top-02.webp",
+      "images/dolce&gabbana-baseball-tank-top-03.webp",
+      "images/dolce&gabbana-baseball-tank-top-04.webp",
+      "images/dolce&gabbana-baseball-tank-top-05.webp"
     ],
     "description": "D&G S/S 2003 baseball tank top.",
     "measurements": { 
@@ -2507,7 +2620,7 @@
     "purchaseLinks": { "VINTED": "https://www.vinted.it/", "VESTIAIRE COLLECTIVE": "https://www.vestiairecollective.com/" }
   },
   {
-    "id": "185",
+    "id": "184",
     "name": "Prada S/S 2001 flap bag with extra wide handle",
     "brand": "Prada",
     "category": "bags",
@@ -2517,8 +2630,12 @@
     "condition": "excellent",
     "material": "leather",
     "images": [
-      "images/NOME_FOTO_1.jpg",
-      "images/NOME_FOTO_2.jpg"
+      "images/prada-flap-bag-01.webp",
+      "images/prada-flap-bag-02.webp",
+      "images/prada-flap-bag-03.webp",
+      "images/prada-flap-bag-04.webp",
+      "images/prada-flap-bag-05.webp",
+      "images/prada-flap-bag-06.webp"
     ],
     "description": "Prada S/S 2001 flap bag with extra wide handle. A combination of red, white and blue leather. It features two snap buttons to close it, as well as a zipper underneath. Subtle beads hardware that turns 360° to avoid any tangling and twisting of the handle and a subtle Prada logo embossed in the fully white side of the exterior. Lined in satin. Measures 29x13x3 with a 26 cm handle drop.",
     "measurements": { 
@@ -2530,7 +2647,7 @@
     "purchaseLinks": null
   }, 
   {
-    "id": "186",
+    "id": "185",
     "name": "Prada Sport S/S 1998 short sleeve shirt",
     "brand": "Prada Sport",
     "category": "top",
@@ -2540,8 +2657,12 @@
     "condition": "excellent",
     "material": "cotton",
     "images": [
-      "images/NOME_FOTO_1.jpg",
-      "images/NOME_FOTO_2.jpg"
+      "images/prada-red-short-sleeve-shirt-01.webp",
+      "images/prada-red-short-sleeve-shirt-02.webp",
+      "images/prada-red-short-sleeve-shirt-03.webp",
+      "images/prada-red-short-sleeve-shirt-04.webp",
+      "images/prada-red-short-sleeve-shirt-05.webp",
+      "images/prada-red-short-sleeve-shirt-06.webp"
     ],
     "description": "Prada Sport Linea Rossa S/S 1998 short sleeve shirt.",
     "measurements": { 
@@ -2550,10 +2671,10 @@
       "length": "..."
     },
     "type": "product",
-    "purchaseLinks": { "VINTED": "https://www.vinted.it/", "VESTIAIRE COLLECTIVE": "https://www.vestiairecollective.com/" }
+    "purchaseLinks": { "VINTED": "https://www.vinted.it/", "VESTIAIRE COLLECTIVE": "https://it.vestiairecollective.com/donna-abbigliamento/top/prada/t-shirt-e-camicie-prada-rosso-cotone-47805189.shtml/" }
   },
   {
-    "id": "187",
+    "id": "186",
     "name": "Jean Paul Gaultier S/S 2001 flower print long-sleeved jersey",
     "brand": "Jean Paul Gaultier",
     "category": "long-sleeves shirt",
@@ -2563,8 +2684,9 @@
     "condition": "good",
     "material": "viscose",
     "images": [
-      "images/NOME_FOTO_1.jpg",
-      "images/NOME_FOTO_2.jpg"
+      "images/jeanpaulgaultier-long-sleeved-jersey-flower-print-01.webp",
+      "images/jeanpaulgaultier-long-sleeved-jersey-flower-print-02.webp",
+      "images/jeanpaulgaultier-long-sleeved-jersey-flower-print-03.webp"
     ],
     "description": "Jean Paul Gaultier S/S 2001 flower print long-sleeved jersey.",
     "measurements": { 
@@ -2573,6 +2695,920 @@
       "length": "..."
     },
     "type": "product",
-    "purchaseLinks": { "VINTED": "https://www.vinted.it/", "VESTIAIRE COLLECTIVE": "https://www.vestiairecollective.com/" }
+    "purchaseLinks": { "VINTED": "https://www.vinted.it/", "VESTIAIRE COLLECTIVE": "https://it.vestiairecollective.com/donna-abbigliamento/top/jean-paul-gaultier/t-shirt-e-camicie-jean-paul-gaultier-multicolore-viscosa-46549771.shtml/" }
+  },
+  {
+    "id": "187",
+    "name": "Roberto Cavalli F/W 2000 red crocodile leather jacket",
+    "brand": "Roberto Cavalli",
+    "category": "jackets",
+    "color": "red",
+    "size": "one size",
+    "year": 2000,
+    "condition": "excellent",
+    "material": "leather",
+    "images": [
+      "images/robertocavalli-jacket-leather-crocodile-red-01.webp",
+      "images/robertocavalli-jacket-leather-crocodile-red-02.webp",
+      "images/robertocavalli-jacket-leather-crocodile-red-03.webp",
+      "images/robertocavalli-jacket-leather-crocodile-red-04.webp",
+      "images/robertocavalli-jacket-leather-crocodile-red-05.webp",
+      "images/robertocavalli-jacket-leather-crocodile-red-06.webp",
+      "images/robertocavalli-jacket-leather-crocodile-red-07.webp",
+      "images/robertocavalli-jacket-leather-crocodile-red-08.webp"
+    ],
+    "description": "Roberto Cavalli F/W 2000 red crocodile leather jacket.",
+    "measurements": { 
+      "chest": "...", 
+      "waist": "...", 
+      "length": "..."
+    },
+    "type": "archive",
+    "purchaseLinks": null
+  },
+  {
+    "id": "188",
+    "name": "Roberto Cavalli 2002 ivory silk wedding dress",
+    "brand": "Roberto Cavalli",
+    "category": "dress",
+    "color": "ivory",
+    "size": "M",
+    "year": 2002,
+    "condition": "excellent",
+    "material": "silk",
+    "images": [
+      "images/robertocavalli-wedding-dress-ivory-01.webp",
+      "images/robertocavalli-wedding-dress-ivory-02.webp",
+      "images/robertocavalli-wedding-dress-ivory-03.webp",
+      "images/robertocavalli-wedding-dress-ivory-04.webp",
+      "images/robertocavalli-wedding-dress-ivory-05.webp",
+      "images/robertocavalli-wedding-dress-ivory-06.webp",
+      "images/robertocavalli-wedding-dress-ivory-07.webp"
+    ],
+    "description": "An incredibly rare Roberto Cavalli 2002 ivory silk wedding dress embellished with floral embroidery made with beads and sequins. Featuring tulle train with rose-shaped appliqués.",
+    "measurements": { 
+      "chest": "...", 
+      "waist": "...", 
+      "length": "..."
+    },
+    "type": "archive",
+    "purchaseLinks": null
+  },
+  {
+    "id": "189",
+    "name": "Gucci by Tom Ford F/W 1999 black lamb leather biker jacket",
+    "brand": "Gucci",
+    "category": "jackets",
+    "color": "black",
+    "size": "40",
+    "year": 1999,
+    "condition": "excellent",
+    "material": "leather",
+    "images": [
+      "images/gucci-leather-biker-jacket-puffed-sleeve-01.webp",
+      "images/gucci-leather-biker-jacket-puffed-sleeve-02.webp",
+      "images/gucci-leather-biker-jacket-puffed-sleeve-03.webp",
+      "images/gucci-leather-biker-jacket-puffed-sleeve-04.webp",
+      "images/gucci-leather-biker-jacket-puffed-sleeve-05.webp",
+      "images/gucci-leather-biker-jacket-puffed-sleeve-06.webp",
+      "images/gucci-leather-biker-jacket-puffed-sleeve-07.webp",
+      "images/gucci-leather-biker-jacket-puffed-sleeve-08.webp",
+      "images/gucci-leather-biker-jacket-puffed-sleeve-09.webp",
+      "images/gucci-leather-biker-jacket-puffed-sleeve-10.webp",
+      "images/gucci-leather-biker-jacket-puffed-sleeve-11.webp"
+    ],
+    "description": "Gucci by Tom Ford F/W 1999 black lamb leather biker jacket. Featuring puffed bell sleeve and slight waist belt.",
+    "measurements": { 
+      "chest": "...", 
+      "waist": "...", 
+      "length": "..."
+    },
+    "type": "archive",
+    "purchaseLinks": null
+  },
+  {
+    "id": "190",
+    "name": "Dolce & Gabbana F/W 2006 moleskin Napoleon military jacket",
+    "brand": "Dolce & Gabbana",
+    "category": "jackets",
+    "color": "brown",
+    "size": "M",
+    "year": 2006,
+    "condition": "excellent",
+    "material": "cotton",
+    "images": [
+      "images/dolcegabbana-moleskin-napoleon-military-jacket-01.webp",
+      "images/dolcegabbana-moleskin-napoleon-military-jacket-02.webp",
+      "images/dolcegabbana-moleskin-napoleon-military-jacket-03.webp"
+    ],
+    "description": "Dolce & Gabbana F/W 2006 moleskin Napoleon military jacket.",
+    "measurements": { 
+      "chest": "...", 
+      "waist": "...", 
+      "length": "..."
+    },
+    "type": "archive",
+    "purchaseLinks": null
+  },
+  {
+    "id": "191",
+    "name": "Prada F/W 2004 robot keychain pendant",
+    "brand": "Prada",
+    "category": "keychain",
+    "color": "black",
+    "size": "one size",
+    "year": 2004,
+    "condition": "excellent",
+    "material": "leather",
+    "images": [
+      "images/prada-robot-keychain-pendant-01.webp",
+      "images/prada-robot-keychain-pendant-02.webp",
+      "images/prada-robot-keychain-pendant-03.webp"
+    ],
+    "description": "Prada F/W 2004 robot keychain pendant. With box and dust bag.",
+    "measurements": { 
+      "chest": "...", 
+      "waist": "...", 
+      "length": "..."
+    },
+    "type": "archive",
+    "purchaseLinks": null
+  },
+  {
+    "id": "192",
+    "name": "Roberto Cavalli Pre F/W 2002/03 reversible fur pony hair lace-up shearling leather jacket",
+    "brand": "Roberto Cavalli",
+    "category": "jackets",
+    "color": "black",
+    "size": "S",
+    "year": 2002,
+    "condition": "excellent",
+    "material": "leather",
+    "images": [
+      "images/robertocavalli-shearling-jacket-lace-up-reversible-01.webp",
+      "images/robertocavalli-shearling-jacket-lace-up-reversible-02.webp",
+      "images/robertocavalli-shearling-jacket-lace-up-reversible-03.webp",
+      "images/robertocavalli-shearling-jacket-lace-up-reversible-04.webp",
+      "images/robertocavalli-shearling-jacket-lace-up-reversible-05.webp",
+      "images/robertocavalli-shearling-jacket-lace-up-reversible-06.webp",
+      "images/robertocavalli-shearling-jacket-lace-up-reversible-07.webp",
+      "images/robertocavalli-shearling-jacket-lace-up-reversible-08.webp",
+      "images/robertocavalli-shearling-jacket-lace-up-reversible-09.webp"
+    ],
+    "description": "Roberto Cavalli Pre F/W 2002/03 reversible fur pony hair lace-up shearling leather jacket.",
+    "measurements": { 
+      "chest": "...", 
+      "waist": "...", 
+      "length": "..."
+    },
+    "type": "archive",
+    "purchaseLinks": null
+  },
+  {
+    "id": "193",
+    "name": "Miu Miu F/W 1999 leather corset",
+    "brand": "Miu Miu",
+    "category": "corset",
+    "color": "brown",
+    "size": "S",
+    "year": 1999,
+    "condition": "excellent",
+    "material": "leather",
+    "images": [
+      "images/miumiu-leather-corset-01.webp",
+      "images/miumiu-leather-corset-02.webp",
+      "images/miumiu-leather-corset-03.webp",
+      "images/miumiu-leather-corset-04.webp",
+      "images/miumiu-leather-corset-05.webp",
+      "images/miumiu-leather-corset-06.webp",
+      "images/miumiu-leather-corset-07.webp"
+    ],
+    "description": "Miu Miu F/W 1999 leather corset. The most iconic and rare piece by Miu Miu",
+    "measurements": { 
+      "chest": "...", 
+      "waist": "...", 
+      "length": "..."
+    },
+    "type": "archive",
+    "purchaseLinks": null
+  },
+  {
+    "id": "194",
+    "name": "Gucci by Tom Ford S/S 1999 leather biker jacket",
+    "brand": "Gucci",
+    "category": "jackets",
+    "color": "black",
+    "size": "S",
+    "year": 1999,
+    "condition": "excellent",
+    "material": "leather",
+    "images": [
+      "images/gucci-leather-biker-jacket-01.webp",
+      "images/gucci-leather-biker-jacket-02.webp",
+      "images/gucci-leather-biker-jacket-03.webp",
+      "images/gucci-leather-biker-jacket-04.webp",
+      "images/gucci-leather-biker-jacket-05.webp",
+      "images/gucci-leather-biker-jacket-06.webp",
+      "images/gucci-leather-biker-jacket-07.webp",
+      "images/gucci-leather-biker-jacket-08.webp",
+      "images/gucci-leather-biker-jacket-09.webp",
+      "images/gucci-leather-biker-jacket-10.webp",
+      "images/gucci-leather-biker-jacket-11.webp"
+    ],
+    "description": "Gucci by Tom Ford S/S 1999 leather biker jacket. One the most iconic pieces by Tom Ford, presented on the runway in different colors.",
+    "measurements": { 
+      "chest": "...", 
+      "waist": "...", 
+      "length": "..."
+    },
+    "type": "archive",
+    "purchaseLinks": null
+  },
+  {
+    "id": "195",
+    "name": "Dolce & Gabbana F/W 1996 damask floral dress",
+    "brand": "Dolce & Gabbana",
+    "category": "dress",
+    "color": "black",
+    "size": "44",
+    "year": 1996,
+    "condition": "excellent",
+    "material": "wool",
+    "images": [
+      "images/dolcegabbana-damask-floral-dress-01.webp",
+      "images/dolcegabbana-damask-floral-dress-02.webp",
+      "images/dolcegabbana-damask-floral-dress-03.webp",
+      "images/dolcegabbana-damask-floral-dress-04.webp",
+      "images/dolcegabbana-damask-floral-dress-05.webp",
+      "images/dolcegabbana-damask-floral-dress-06.webp",
+      "images/dolcegabbana-damask-floral-dress-07.webp",
+      "images/dolcegabbana-damask-floral-dress-08.webp",
+      "images/dolcegabbana-damask-floral-dress-09.webp",
+      "images/dolcegabbana-damask-floral-dress-10.webp"
+    ],
+    "description": "Dolce & Gabbana F/W 1996 damask floral dress.",
+    "measurements": { 
+      "chest": "...", 
+      "waist": "...", 
+      "length": "..."
+    },
+    "type": "product",
+    "purchaseLinks": { "VINTED": "https://www.vinted.it/", "VESTIAIRE COLLECTIVE": "https://it.vestiairecollective.com/donna-abbigliamento/abiti/dolce-gabbana/abiti-dolce-gabbana-nero-lana-56507830.shtml/" }
+  },
+  {
+    "id": "196",
+    "name": "Roberto Cavalli F/W 2001 gradient sweater with embroidered lilies",
+    "brand": "Roberto Cavalli",
+    "category": "sweater",
+    "color": "green",
+    "size": "M",
+    "year": 2001,
+    "condition": "excellent",
+    "material": "wool",
+    "images": [
+      "images/robertocavalli-gradient-sweater-lilies-01.webp",
+      "images/robertocavalli-gradient-sweater-lilies-02.webp",
+      "images/robertocavalli-gradient-sweater-lilies-03.webp"
+    ],
+    "description": "Roberto Cavalli F/W 2001 gradient sweater with embroidered lilies.",
+    "measurements": { 
+      "chest": "...", 
+      "waist": "...", 
+      "length": "..."
+    },
+    "type": "archive",
+    "purchaseLinks": null
+  },
+  {
+    "id": "197",
+    "name": "Christian Dior by John Galliano F/W 2006 cream silk taffeta pleated trim cocktail dress",
+    "brand": "Christian Dior",
+    "category": "dress",
+    "color": "cream",
+    "size": "44",
+    "year": 1996,
+    "condition": "excellent",
+    "material": "silk",
+    "images": [
+      "images/christiandior-pleated-trim-cocktail-dress-01.webp",
+      "images/christiandior-pleated-trim-cocktail-dress-02.webp",
+      "images/christiandior-pleated-trim-cocktail-dress-03.webp",
+      "images/christiandior-pleated-trim-cocktail-dress-04.webp",
+      "images/christiandior-pleated-trim-cocktail-dress-05.webp",
+      "images/christiandior-pleated-trim-cocktail-dress-06.webp",
+      "images/christiandior-pleated-trim-cocktail-dress-07.webp",
+      "images/christiandior-pleated-trim-cocktail-dress-08.webp"
+    ],
+    "description": "Christian Dior by John Galliano F/W 2006 cream silk taffeta pleated trim cocktail dress.",
+    "measurements": { 
+      "chest": "...", 
+      "waist": "...", 
+      "length": "..."
+    },
+    "type": "product",
+    "purchaseLinks": { "VINTED": "https://www.vinted.it/", "VESTIAIRE COLLECTIVE": "https://it.vestiairecollective.com/donna-abbigliamento/abiti/dior/abiti-dior-beige-seta-56507367.shtml/" }
+  },
+  {
+    "id": "198",
+    "name": "Jean Paul Gaultier F/W 1994 menswear heraldry print hoodie",
+    "brand": "Jean Paul Gaultier",
+    "category": "hoodie",
+    "color": "cream",
+    "size": "M",
+    "year": 1994,
+    "condition": "excellent",
+    "material": "cotton",
+    "images": [
+      "images/jeanpaulgaultier-heraldry-hoodie-01.webp",
+      "images/jeanpaulgaultier-heraldry-hoodie-02.webp",
+      "images/jeanpaulgaultier-heraldry-hoodie-03.webp",
+      "images/jeanpaulgaultier-heraldry-hoodie-04.webp",
+      "images/jeanpaulgaultier-heraldry-hoodie-05.webp",
+      "images/jeanpaulgaultier-heraldry-hoodie-06.webp",
+      "images/jeanpaulgaultier-heraldry-hoodie-07.webp",
+      "images/jeanpaulgaultier-heraldry-hoodie-08.webp",
+      "images/jeanpaulgaultier-heraldry-hoodie-09.webp",
+      "images/jeanpaulgaultier-heraldry-hoodie-10.webp",
+      "images/jeanpaulgaultier-heraldry-hoodie-11.webp",
+      "images/jeanpaulgaultier-heraldry-hoodie-12.webp"
+    ],
+    "description": "Jean Paul Gaultier F/W 1994 menswear \"Tarbullbou 'Deville\" & S/S 1994 \"Les Tatouages\" heraldry print hoodie. An iconic and rare print seen in both collections, featuring tattoo motifs and religious symbols.",
+    "measurements": { 
+      "chest": "...", 
+      "waist": "...", 
+      "length": "..."
+    },
+    "type": "archive",
+    "purchaseLinks": null
+  },
+  {
+    "id": "199",
+    "name": "Miu Miu F/W 1994 studded brown velvet bag",
+    "brand": "Miu Miu",
+    "category": "bags",
+    "color": "brown",
+    "size": "one size",
+    "year": 1994,
+    "condition": "excellent",
+    "material": "velvet",
+    "images": [
+      "images/miumiu-studded-brown-velvet-bag-01.webp",
+      "images/miumiu-studded-brown-velvet-bag-02.webp",
+      "images/miumiu-studded-brown-velvet-bag-03.webp",
+      "images/miumiu-studded-brown-velvet-bag-04.webp",
+      "images/miumiu-studded-brown-velvet-bag-05.webp",
+      "images/miumiu-studded-brown-velvet-bag-06.webp",
+      "images/miumiu-studded-brown-velvet-bag-07.webp",
+      "images/miumiu-studded-brown-velvet-bag-08.webp"
+    ],
+    "description": "Miu Miu F/W 1994 studded brown velvet bag.",
+    "measurements": { 
+      "chest": "...", 
+      "waist": "...", 
+      "length": "..."
+    },
+    "type": "archive",
+    "purchaseLinks": null
+  },
+  {
+    "id": "200",
+    "name": "Dolce & Gabbana F/W 2002 cowhide midi skirt",
+    "brand": "Dolce & Gabbana",
+    "category": "skirt",
+    "color": "white",
+    "size": "38",
+    "year": 2002,
+    "condition": "unworn",
+    "material": "calf",
+    "images": [
+      "images/dolcegabbana-cowhide-midi-skirt-01.webp",
+      "images/dolcegabbana-cowhide-midi-skirt-02.webp",
+      "images/dolcegabbana-cowhide-midi-skirt-03.webp",
+      "images/dolcegabbana-cowhide-midi-skirt-04.webp",
+      "images/dolcegabbana-cowhide-midi-skirt-05.webp",
+      "images/dolcegabbana-cowhide-midi-skirt-06.webp",
+      "images/dolcegabbana-cowhide-midi-skirt-07.webp",
+      "images/dolcegabbana-cowhide-midi-skirt-08.webp",
+      "images/dolcegabbana-cowhide-midi-skirt-09.webp",
+      "images/dolcegabbana-cowhide-midi-skirt-10.webp"
+    ],
+    "description": "Dolce & Gabbana F/W 2002 cowhide midi skirt.",
+    "measurements": { 
+      "chest": "...", 
+      "waist": "...", 
+      "length": "..."
+    },
+    "type": "product",
+    "purchaseLinks": { "VINTED": "https://www.vinted.it/", "VESTIAIRE COLLECTIVE": "https://it.vestiairecollective.com/donna-abbigliamento/gonne/dolce-gabbana/gonne-dolce-gabbana-altro-pelle-di-vitello-effetto-cavallino-61884980.shtml/" }
+  },
+  {
+    "id": "201",
+    "name": "Ann Demeulemeester black lace-up combat boots with double belt straps",
+    "brand": "Ann Demeulemeester",
+    "category": "boots",
+    "color": "black",
+    "size": "40",
+    "year": 2003,
+    "condition": "new",
+    "material": "leather",
+    "images": [
+      "images/anndemeulemeester-lace-up-combat-boots-01.webp",
+      "images/anndemeulemeester-lace-up-combat-boots-02.webp",
+      "images/anndemeulemeester-lace-up-combat-boots-03.webp",
+      "images/anndemeulemeester-lace-up-combat-boots-04.webp",
+      "images/anndemeulemeester-lace-up-combat-boots-05.webp",
+      "images/anndemeulemeester-lace-up-combat-boots-06.webp",
+      "images/anndemeulemeester-lace-up-combat-boots-07.webp"
+    ],
+    "description": "Ann Demeulemeester Re-Edition F/W 2003 black lace-up combat boots with double belt straps. New with box.",
+    "measurements": { 
+      "chest": "...", 
+      "waist": "...", 
+      "length": "..."
+    },
+    "type": "archive",
+    "purchaseLinks": null
+  },
+  {
+    "id": "202",
+    "name": "Alexander McQueen F/W 2001 black satin gown",
+    "brand": "Alexander McQueen",
+    "category": "dress",
+    "color": "black",
+    "size": "42",
+    "year": 2001,
+    "condition": "excellent",
+    "material": "satin",
+    "images": [
+      "images/alexandermcqueen-black-satin-gown-01.webp",
+      "images/alexandermcqueen-black-satin-gown-02.webp",
+      "images/alexandermcqueen-black-satin-gown-03.webp",
+      "images/alexandermcqueen-black-satin-gown-04.webp",
+      "images/alexandermcqueen-black-satin-gown-05.webp",
+      "images/alexandermcqueen-black-satin-gown-06.webp",
+      "images/alexandermcqueen-black-satin-gown-07.webp",
+      "images/alexandermcqueen-black-satin-gown-08.webp",
+      "images/alexandermcqueen-black-satin-gown-09.webp",
+      "images/alexandermcqueen-black-satin-gown-10.webp",
+      "images/alexandermcqueen-black-satin-gown-11.webp"
+    ],
+    "description": "Alexander McQueen F/W 2001 \"What a Merry-Go-Round\" black satin gown. Asymmetrical zip closure wraps across the body and tiered ruffles of tulle on the bodice.",
+    "measurements": { 
+      "chest": "...", 
+      "waist": "...", 
+      "length": "..."
+    },
+    "type": "archive",
+    "purchaseLinks": null
+  },
+  {
+    "id": "203",
+    "name": "D&G F/W 2003 skull knit turtleneck",
+    "brand": "D&G",
+    "category": "jumper",
+    "color": "black",
+    "size": "M",
+    "year": 2003,
+    "condition": "new",
+    "material": "wool",
+    "images": [
+      "images/dolce&gabbana-skull-knit-turtleneck-01.webp",
+      "images/dolce&gabbana-skull-knit-turtleneck-02.webp",
+      "images/dolce&gabbana-skull-knit-turtleneck-03.webp",
+      "images/dolce&gabbana-skull-knit-turtleneck-04.webp"
+    ],
+    "description": "D&G F/W 2003 skull knit turtleneck.",
+    "measurements": { 
+      "chest": "...", 
+      "waist": "...", 
+      "length": "..."
+    },
+    "type": "archive",
+    "purchaseLinks": null
+  },
+  {
+    "id": "204",
+    "name": "Roberto Cavalli early 2000 stitched jeans",
+    "brand": "Roberto Cavalli",
+    "category": "jeans",
+    "color": "blue",
+    "size": "M",
+    "year": 2000,
+    "condition": "excellent",
+    "material": "cotton",
+    "images": [
+      "images/robertocavalli-stitched-jeans-01.webp",
+      "images/robertocavalli-stitched-jeans-02.webp",
+      "images/robertocavalli-stitched-jeans-03.webp",
+      "images/robertocavalli-stitched-jeans-04.webp",
+      "images/robertocavalli-stitched-jeans-05.webp",
+      "images/robertocavalli-stitched-jeans-06.webp",
+      "images/robertocavalli-stitched-jeans-07.webp",
+      "images/robertocavalli-stitched-jeans-08.webp",
+      "images/robertocavalli-stitched-jeans-09.webp"
+    ],
+    "description": "Roberto Cavalli early 2000 stitched jeans",
+    "measurements": { 
+      "chest": "...", 
+      "waist": "...", 
+      "length": "..."
+    },
+    "type": "archive",
+    "purchaseLinks": null
+  },
+  {
+    "id": "205",
+    "name": "Alexander McQueen S/S 2000 \"Eye\" tailleur and skirt",
+    "brand": "Alexander McQueen",
+    "category": "set",
+    "color": "white",
+    "size": "42",
+    "year": 2000,
+    "condition": "excellent",
+    "material": "cotton",
+    "images": [
+      "images/alexandermcqueen-eye-set-tailleur-skirt-01.webp",
+      "images/alexandermcqueen-eye-set-tailleur-skirt-02.webp",
+      "images/alexandermcqueen-eye-set-tailleur-skirt-03.webp",
+      "images/alexandermcqueen-eye-set-tailleur-skirt-04.webp",
+      "images/alexandermcqueen-eye-set-tailleur-skirt-05.webp",
+      "images/alexandermcqueen-eye-set-tailleur-skirt-06.webp",
+      "images/alexandermcqueen-eye-set-tailleur-skirt-07.webp",
+      "images/alexandermcqueen-eye-set-tailleur-skirt-08.webp",
+      "images/alexandermcqueen-eye-set-tailleur-skirt-09.webp",
+      "images/alexandermcqueen-eye-set-tailleur-skirt-10.webp",
+      "images/alexandermcqueen-eye-set-tailleur-skirt-11.webp",
+      "images/alexandermcqueen-eye-set-tailleur-skirt-12.webp"
+    ],
+    "description": "Alexander McQueen S/S 2000 \"Eye\" tailleur and skirt.",
+    "measurements": { 
+      "chest": "...", 
+      "waist": "...", 
+      "length": "..."
+    },
+    "type": "archive",
+    "purchaseLinks": null
+  },
+  {
+    "id": "206",
+    "name": "Prada F/W 1998 leather coat",
+    "brand": "Prada",
+    "category": "coats",
+    "color": "black",
+    "size": "S",
+    "year": 1998,
+    "condition": "excellent",
+    "material": "leather",
+    "images": [
+      "images/prada-jacket-leather-women-01.webp",
+      "images/prada-jacket-leather-women-02.webp",
+      "images/prada-jacket-leather-women-03.webp",
+      "images/prada-jacket-leather-women-04.webp",
+      "images/prada-jacket-leather-women-05.webp",
+      "images/prada-jacket-leather-women-06.webp"
+    ],
+    "description": "Prada F/W 1998 leather coat. Velcro closure instead of buttons, a signature from the Prada 1998 collection.",
+    "measurements": { 
+      "chest": "...", 
+      "waist": "...", 
+      "length": "..."
+    },
+    "type": "archive",
+    "purchaseLinks": null
+  },
+  {
+    "id": "207",
+    "name": "Prada F/W 1998 nylon coat",
+    "brand": "Prada",
+    "category": "coats",
+    "color": "blue",
+    "size": "M",
+    "year": 1998,
+    "condition": "excellent",
+    "material": "nylon",
+    "images": [
+      "images/prada-jacket-nylon-men-01.webp",
+      "images/prada-jacket-nylon-men-02.webp",
+      "images/prada-jacket-nylon-men-03.webp",
+      "images/prada-jacket-nylon-men-04.webp",
+      "images/prada-jacket-nylon-men-05.webp"
+    ],
+    "description": "Prada F/W 1998 nylon coat. Velcro closure instead of buttons, a signature from the Prada 1998 collection.",
+    "measurements": { 
+      "chest": "...", 
+      "waist": "...", 
+      "length": "..."
+    },
+    "type": "archive",
+    "purchaseLinks": null
+  },
+  {
+    "id": "208",
+    "name": "Roberto Cavalli F/W 1999 sample leather pants with floral pattern",
+    "brand": "Roberto Cavalli",
+    "category": "pants",
+    "color": "brown",
+    "size": "M",
+    "year": 1999,
+    "condition": "new",
+    "material": "leather",
+    "images": [
+      "images/robertocavalli-sample-leather-pants-floral-01.webp",
+      "images/robertocavalli-sample-leather-pants-floral-02.webp",
+      "images/robertocavalli-sample-leather-pants-floral-03.webp",
+      "images/robertocavalli-sample-leather-pants-floral-04.webp",
+      "images/robertocavalli-sample-leather-pants-floral-05.webp",
+      "images/robertocavalli-sample-leather-pants-floral-06.webp",
+      "images/robertocavalli-sample-leather-pants-floral-07.webp", 
+      "images/robertocavalli-sample-leather-pants-floral-08.webp",
+      "images/robertocavalli-sample-leather-pants-floral-09.webp"
+    ],
+    "description": "Roberto Cavalli F/W 1999 sample leather pants with floral pattern.",
+    "measurements": { 
+      "chest": "...", 
+      "waist": "...", 
+      "length": "..."
+    },
+    "type": "archive",
+    "purchaseLinks": null
+  },
+  {
+    "id": "209",
+    "name": "Miu Miu F/W 1999 red padded leather biker boots",
+    "brand": "Miu Miu",
+    "category": "boots",
+    "color": "red",
+    "size": "35",
+    "year": 1999,
+    "condition": "new",
+    "material": "leather",
+    "images": [
+      "images/miumiu-leather-biker-boots-red-01.webp",
+      "images/miumiu-leather-biker-boots-red-02.webp",
+      "images/miumiu-leather-biker-boots-red-03.webp",
+      "images/miumiu-leather-biker-boots-red-04.webp",
+      "images/miumiu-leather-biker-boots-red-05.webp",
+      "images/miumiu-leather-biker-boots-red-06.webp",
+      "images/miumiu-leather-biker-boots-red-07.webp"
+    ],
+    "description": "Miu Miu 1999 red padded leather biker boots.",
+    "measurements": { 
+      "chest": "...", 
+      "waist": "...", 
+      "length": "..."
+    },
+    "type": "archive",
+    "purchaseLinks": null
+  },
+  {
+    "id": "210",
+    "name": "Dolce & Gabbana F/W 1994 top embellished with sequins.",
+    "brand": "Dolce & Gabbana",
+    "category": "top",
+    "color": "multicolour",
+    "size": "44",
+    "year": 1994,
+    "condition": "excellent",
+    "material": "cotton",
+    "images": [
+      "images/dolcegabbana-top-sequins-01.webp",
+      "images/dolcegabbana-top-sequins-02.webp",
+      "images/dolcegabbana-top-sequins-03.webp",
+      "images/dolcegabbana-top-sequins-04.webp",
+      "images/dolcegabbana-top-sequins-05.webp",
+      "images/dolcegabbana-top-sequins-06.webp",
+      "images/dolcegabbana-top-sequins-07.webp",
+      "images/dolcegabbana-top-sequins-08.webp"
+    ],
+    "description": "Dolce & Gabbana F/W 1994 \"New Rock N' Roll\" top embellished with sequins",
+    "measurements": { 
+      "chest": "...", 
+      "waist": "...", 
+      "length": "..."
+    },
+    "type": "archive",
+    "purchaseLinks": null
+  },
+  {
+    "id": "211",
+    "name": "Gareth Pugh F/W 2012 spyke claw silver ring",
+    "brand": "Gareth Pugh",
+    "category": "ring",
+    "color": "silver",
+    "size": "one size",
+    "year": 2012,
+    "condition": "excellent",
+    "material": "silver",
+    "images": [
+      "images/garethpugh-spyke-claw-silver-ring-01.webp",
+      "images/garethpugh-spyke-claw-silver-ring-02.webp",
+      "images/garethpugh-spyke-claw-silver-ring-03.webp"
+    ],
+    "description": "Gareth Pugh F/W 2012 spyke claw silver ring.",
+    "measurements": { 
+      "chest": "...", 
+      "waist": "...", 
+      "length": "..."
+    },
+    "type": "archive",
+    "purchaseLinks": null
+  },
+  {
+    "id": "212",
+    "name": "Maison Martin Margiela S/S 2001 pig suede leather pants",
+    "brand": "Maison Martin Margiela",
+    "category": "pants",
+    "color": "beige",
+    "size": "48",
+    "year": 2001,
+    "condition": "new",
+    "material": "leather",
+    "images": [
+      "images/maisonmartinmargiela-pig-suede-leather-pants-01.webp",
+      "images/maisonmartinmargiela-pig-suede-leather-pants-02.webp",
+      "images/maisonmartinmargiela-pig-suede-leather-pants-03.webp",
+      "images/maisonmartinmargiela-pig-suede-leather-pants-04.webp",
+      "images/maisonmartinmargiela-pig-suede-leather-pants-05.webp",
+      "images/maisonmartinmargiela-pig-suede-leather-pants-06.webp",
+      "images/maisonmartinmargiela-pig-suede-leather-pants-07.webp",
+      "images/maisonmartinmargiela-pig-suede-leather-pants-08.webp"
+    ],
+    "description": "Maison Martin Margiela S/S 2001 pig suede leather pants.",
+    "measurements": { 
+      "chest": "...", 
+      "waist": "...", 
+      "length": "..."
+    },
+    "type": "archive",
+    "purchaseLinks": null
+  },
+  {
+    "id": "213",
+    "name": "Miu Miu F/W 1999 utility wool and nylon set",
+    "brand": "Miu Miu",
+    "category": "set",
+    "color": "brown",
+    "size": "M",
+    "year": 1999,
+    "condition": "excellent",
+    "material": "wool",
+    "images": [
+      "images/miumiu-utility-wool-nylon-set-01.webp",
+      "images/miumiu-utility-wool-nylon-set-02.webp",
+      "images/miumiu-utility-wool-nylon-set-03.webp",
+      "images/miumiu-utility-wool-nylon-set-04.webp",
+      "images/miumiu-utility-wool-nylon-set-05.webp",
+      "images/miumiu-utility-wool-nylon-set-06.webp",
+      "images/miumiu-utility-wool-nylon-set-07.webp",
+      "images/miumiu-utility-wool-nylon-set-08.webp",
+      "images/miumiu-utility-wool-nylon-set-09.webp",
+      "images/miumiu-utility-wool-nylon-set-10.webp"
+    ],
+    "description": "Miu Miu F/W 1999 utility wool and nylon set featuring a back pocket detail.",
+    "measurements": { 
+      "chest": "...", 
+      "waist": "...", 
+      "length": "..."
+    },
+    "type": "archive",
+    "purchaseLinks": null
+  },
+  {
+    "id": "214",
+    "name": "Roberto Cavalli F/W 2001 distressed animalier top",
+    "brand": "Roberto Cavalli",
+    "category": "top",
+    "color": "multi",
+    "size": "M",
+    "year": 2001,
+    "condition": "excellent",
+    "material": "cashmere",
+    "images": [
+      "images/robertocavalli-distressed-animalier-cashmere-silk-top-01.webp",
+      "images/robertocavalli-distressed-animalier-cashmere-silk-top-02.webp",
+      "images/robertocavalli-distressed-animalier-cashmere-silk-top-03.webp",
+      "images/robertocavalli-distressed-animalier-cashmere-silk-top-04.webp",
+      "images/robertocavalli-distressed-animalier-cashmere-silk-top-05.webp",
+      "images/robertocavalli-distressed-animalier-cashmere-silk-top-06.webp",
+      "images/robertocavalli-distressed-animalier-cashmere-silk-top-07.webp"
+    ],
+    "description": "Roberto Cavalli F/W 2001 distressed animalier top, 100% cashmere with silk inserts.",
+    "measurements": { 
+      "chest": "...", 
+      "waist": "...", 
+      "length": "..."
+    },
+    "type": "archive",
+    "purchaseLinks": null
+  },
+  {
+    "id": "215",
+    "name": "Jil Sander by Raf Simons F/W 2007 shearling bomber jacket",
+    "brand": "Jil Sander",
+    "category": "jacket",
+    "color": "black",
+    "size": "M",
+    "year": 2007,
+    "condition": "excellent",
+    "material": "nylon",
+    "images": [
+      "images/jilsander-rafsimons-shearling-bomber-jacket-01.webp",
+      "images/jilsander-rafsimons-shearling-bomber-jacket-02.webp",
+      "images/jilsander-rafsimons-shearling-bomber-jacket-03.webp",
+      "images/jilsander-rafsimons-shearling-bomber-jacket-04.webp",
+      "images/jilsander-rafsimons-shearling-bomber-jacket-05.webp"
+    ],
+    "description": "Jil Sander by Raf Simons F/W 2007 shearling bomber jacket.",
+    "measurements": { 
+      "chest": "...", 
+      "waist": "...", 
+      "length": "..."
+    },
+    "type": "archive",
+    "purchaseLinks": null
+  },
+  {
+    "id": "216",
+    "name": "Alexander McQueen F/W 2002 corset denim jacket",
+    "brand": "Alexander McQueen",
+    "category": "jacket",
+    "color": "blue",
+    "size": "40",
+    "year": 2002,
+    "condition": "new with tag",
+    "material": "denim",
+    "images": [
+      "images/alexandermcqueen-corset-denim-jacket-01.webp",
+      "images/alexandermcqueen-corset-denim-jacket-02.webp",
+      "images/alexandermcqueen-corset-denim-jacket-03.webp",
+      "images/alexandermcqueen-corset-denim-jacket-04.webp",
+      "images/alexandermcqueen-corset-denim-jacket-05.webp",
+      "images/alexandermcqueen-corset-denim-jacket-06.webp",
+      "images/alexandermcqueen-corset-denim-jacket-07.webp",
+      "images/alexandermcqueen-corset-denim-jacket-08.webp",
+      "images/alexandermcqueen-corset-denim-jacket-09.webp",
+      "images/alexandermcqueen-corset-denim-jacket-10.webp"
+    ],
+    "description": "Alexander McQueen F/W 2002 corset denim jacket. Deadstock .",
+    "measurements": { 
+      "chest": "...", 
+      "waist": "...", 
+      "length": "..."
+    },
+    "type": "archive",
+    "purchaseLinks": null
+  },
+  {
+    "id": "217",
+    "name": "Helmut Lang S/S 2005 white knots dress",
+    "brand": "Helmut Lang",
+    "category": "dress",
+    "color": "white",
+    "size": "M",
+    "year": 2005,
+    "condition": "excellent",
+    "material": "cotton",
+    "images": [
+      "images/helmutlang-white-knots-dress-01.webp",
+      "images/helmutlang-white-knots-dress-02.webp",
+      "images/helmutlang-white-knots-dress-03.webp",
+      "images/helmutlang-white-knots-dress-04.webp",
+      "images/helmutlang-white-knots-dress-05.webp",
+      "images/helmutlang-white-knots-dress-06.webp",
+      "images/helmutlang-white-knots-dress-07.webp"
+    ],
+    "description": "Helmut Lang S/S 2005 white knots dress.",
+    "measurements": { 
+      "chest": "...", 
+      "waist": "...", 
+      "length": "..."
+    },
+    "type": "archive",
+    "purchaseLinks": null
+  }, 
+  {
+    "id": "218",
+    "name": "Roberto Cavalli S/S 2000 pink silk jumpsuit floral rose print",
+    "brand": "Roberto Cavalli",
+    "category": "jumpsuit",
+    "color": "pink",
+    "size": "S",
+    "year": 2000,
+    "condition": "excellent",
+    "material": "silk",
+    "images": [
+      "images/robertocavalli-pink-silk-jumpsuit-01.webp",
+      "images/robertocavalli-pink-silk-jumpsuit-02.webp",
+      "images/robertocavalli-pink-silk-jumpsuit-03.webp",
+      "images/robertocavalli-pink-silk-jumpsuit-04.webp"
+    ],
+    "description": "Roberto Cavalli S/S 2000 pink silk jumpsuit with floral rose print.",
+    "measurements": { 
+      "chest": "...", 
+      "waist": "...", 
+      "length": "..."
+    },
+    "type": "archive",
+    "purchaseLinks": null
   }
 ]

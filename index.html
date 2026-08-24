@@ -3,7 +3,16 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>gdarchivio online</title>
+    <title>gdarchivio | fashion archive</title>
+    
+    <meta name="description" content="Digital fashion archive. Authentic pieces from the world's most iconic maisons.">
+    <meta property="og:title" content="gdarchivio — digital fashion archive">
+    <meta property="og:description" content="Digital fashion archive. Authentic pieces from the world's most iconic maisons.">
+    <meta property="og:image" content="https://gdarchivio.com/images/logo-icona.webp">
+    <meta property="og:url" content="https://gdarchivio.com">
+    <meta property="og:type" content="website">
+    <meta name="twitter:card" content="summary_large_image">
+
     <link rel="icon" type="image/png" href="https://placehold.co/32x32/000000/FFFFFF/png?text=GD" />
 
     <script src="https://cdn.tailwindcss.com"></script>
@@ -63,8 +72,8 @@
     <noscript>Per visualizzare questa applicazione, è necessario abilitare JavaScript.</noscript>
     <div id="root"></div>
 
-    <script src="https://unpkg.com/react@18/umd/react.development.js" crossorigin></script>
-    <script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js" crossorigin></script>
+    <script src="https://unpkg.com/react@18/umd/react.production.min.js" crossorigin></script>
+    <script src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js" crossorigin></script>
     
     <script>
     window.addEventListener('load', runApp);
@@ -79,10 +88,32 @@
         const { createRoot } = ReactDOM;
         const e = React.createElement;
         
-        // ==========================================================
-        // COSTANTI E FUNZIONI UTILI
-        // ==========================================================
-        const getPlaceholderImageUrl = (width, height, text) => `https://placehold.co/${width}x${height}/f0f0f0/333?text=${encodeURIComponent(text)}`;
+        const forceScrollTop = () => {
+            requestAnimationFrame(() => {
+                window.scrollTo(0, 0);
+                if (document.documentElement) document.documentElement.scrollTop = 0;
+                if (document.body) document.body.scrollTop = 0;
+            });
+        };
+
+        const createPlaceholderSvg = (title = "gdarchivio") => {
+            const svg = `
+                <svg xmlns="http://www.w3.org/2000/svg" width="800" height="800" viewBox="0 0 800 800">
+                    <rect width="100%" height="100%" fill="#fafafa"/>
+                    <rect x="20" y="20" width="760" height="760" fill="none" stroke="#e5e5e5" stroke-dasharray="6 6"/>
+                    <text x="50%" y="48%" font-family="monospace" font-size="20" fill="#111" text-anchor="middle" letter-spacing="3" text-transform="uppercase" font-weight="bold">${title}</text>
+                    <text x="50%" y="54%" font-family="monospace" font-size="12" fill="#999" text-anchor="middle" letter-spacing="2" text-transform="uppercase">image in archive</text>
+                </svg>
+            `;
+            return `data:image/svg+xml;utf8,${encodeURIComponent(svg)}`;
+        };
+
+        const resolveImage = (imgSrc, title = "gdarchivio") => {
+            if (!imgSrc || imgSrc.includes('placeholder') || imgSrc.includes('NOME_FOTO')) {
+                return createPlaceholderSvg(title);
+            }
+            return imgSrc;
+        };
 
         const generateFilterOptions = (products, libraryItems) => {
             const collectionItems = products.filter(p => p.type === 'product');
@@ -128,12 +159,8 @@
             };
         };
 
-
         const sortOptions = ['name a–z', 'name z–a', 'brand a-z', 'brand z-a', 'year old to new', 'year new to old'];
         
-        // ==========================================================
-        // COMPONENTI ICONA INLINE
-        // ==========================================================
         const Icon = ({ name, size = 16, className = '' }) => {
             const iconProps = { xmlns: 'http://www.w3.org/2000/svg', width: size, height: size, viewBox: '0 0 24 24', fill: 'none', stroke: 'currentColor', strokeWidth: 2, strokeLinecap: 'round', strokeLinejoin: 'round', className: className };
             const icons = {
@@ -148,14 +175,12 @@
                 Heart: e('svg', iconProps, e('path', { d: 'M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z'})),
                 HeartFilled: e('svg', {...iconProps, fill: 'currentColor', stroke: 'currentColor'}, e('path', { d: 'M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z'})),
                 Share: e('svg', iconProps, e('circle', {cx: '18', cy: '5', r: '3'}), e('circle', {cx: '6', cy: '12', r: '3'}), e('circle', {cx: '18', cy: '19', r: '3'}), e('line', {x1: '8.59', y1: '13.51', x2: '15.42', y2: '17.49'}), e('line', {x1: '15.41', y1: '6.51', x2: '8.59', y2: '10.49'})),
-                Mail: e('svg', iconProps, e('path', { d: 'M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z' }), e('polyline', { points: '22,6 12,13 2,6' }))
+                Mail: e('svg', iconProps, e('path', { d: 'M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z' }), e('polyline', { points: '22,6 12,13 2,6' })),
+                Maximize: e('svg', iconProps, e('path', { d: 'M8 3H5a2 2 0 0 0-2 2v3m18 0V5a2 2 0 0 0-2-2h-3m0 18h3a2 2 0 0 0 2-2v-3M3 16v3a2 2 0 0 0 2 2h3' }))
             };
             return icons[name] || null;
         };
 
-        // ==========================================================
-        // COMPONENTI DROPDOWN E PANEL
-        // ==========================================================
         const FilterDropdown = ({ label, values, isOpen, onToggle, selectedValues, onFilterChange }) => {
             return e('div', { className: 'relative' },
                 e('button', {
@@ -281,10 +306,7 @@
             );
         };
 
-        // ==========================================================
-        // COMPONENTI UI RIUTILIZZABILI
-        // ==========================================================
-        const Header = ({ navigateTo, currentRoute, searchQuery, onSearchChange }) => {
+        const Header = ({ navigateTo, currentRoute, searchQuery, onSearchChange, wishlistCount }) => {
             const [isMenuOpen, setIsMenuOpen] = useState(false);
             const navItems = [
                 { label: 'Collection', page: '#collection' },
@@ -294,7 +316,7 @@
             ];
 
             const navigateAndClose = (path) => {
-                navigateTo(path);
+                navigateTo(path, null, { resetPage: true });
                 setIsMenuOpen(false);
             };
 
@@ -314,31 +336,54 @@
                     e('div', { className: 'container mx-auto px-4 sm:px-6 lg:px-8' },
                         e('div', { className: 'flex items-center justify-between h-20' },
                             e('a', { href: '#home', onClick: (ev) => { ev.preventDefault(); navigateAndClose('#home'); }, className: 'flex items-center gap-3' },
-                                e('img', { src: './images/logo-icona.webp', alt: 'gdarchivio icona', className: 'w-8 h-8 rounded-full' }),
+                                e('img', { 
+                                    src: './images/logo-icona.webp', 
+                                    alt: 'gdarchivio icona', 
+                                    className: 'w-8 h-8 rounded-full object-cover',
+                                    onError: (ev) => { ev.target.src = createPlaceholderSvg("GD"); }
+                                }),
                                 e('span', { className: 'font-bitcount-single font-medium text-4xl' }, 'gdarchivio')
                             ),
-                            e('div', { className: 'hidden md:flex items-center gap-x-12 ml-auto' },
+                            e('div', { className: 'hidden md:flex items-center gap-x-8 ml-auto' },
                                 e('nav', { className: 'flex items-center space-x-8' },
                                     navItems.map(item => e('a', {
                                         key: item.label,
                                         href: item.page,
-                                        onClick: (ev) => { ev.preventDefault(); navigateTo(item.page); },
+                                        onClick: (ev) => { ev.preventDefault(); navigateTo(item.page, null, { resetPage: true }); },
                                         className: `font-martian-mono uppercase tracking-wider text-sm ${currentRoute.startsWith(item.page) ? 'font-bold' : 'font-normal'} hover:font-bold transition-all`
                                     }, item.label))
+                                ),
+                                e('a', {
+                                    href: '#wishlist',
+                                    onClick: (ev) => { ev.preventDefault(); navigateTo('#wishlist', null, { resetPage: true }); },
+                                    className: `relative text-black hover:opacity-70 transition-opacity flex items-center ${currentRoute === '#wishlist' ? 'scale-110 font-bold' : ''}`
+                                },
+                                    e(Icon, { name: wishlistCount > 0 ? 'HeartFilled' : 'Heart', size: 18 }),
+                                    wishlistCount > 0 && e('span', { className: 'ml-1.5 text-xs font-martian-mono font-bold' }, `(${wishlistCount})`)
                                 ),
                                 e('div', { className: 'relative' },
                                     e('input', { 
                                         type: 'text', 
                                         placeholder: 'search', 
-                                        className: 'border-b border-gray-300 py-1.5 pl-0 pr-8 w-40 text-sm focus:outline-none focus:border-black font-martian-mono placeholder-cold-gray bg-transparent',
+                                        className: 'border-b border-gray-300 py-1.5 pl-0 pr-8 w-36 text-sm focus:outline-none focus:border-black font-martian-mono placeholder-cold-gray bg-transparent',
                                         value: searchQuery,
                                         onChange: (ev) => onSearchChange(ev.target.value)
                                     }),
                                     e('div', { className: 'absolute inset-y-0 right-0 flex items-center pr-1 pointer-events-none' }, e(Icon, { name: 'Search', size: 16, className: 'text-gray-400' }))
                                 )
                             ),
-                            e('button', { className: 'md:hidden ml-auto', onClick: () => setIsMenuOpen(!isMenuOpen) },
-                                e(Icon, { name: isMenuOpen ? 'X' : 'Menu', size: 24 })
+                            e('div', { className: 'flex items-center gap-4 md:hidden ml-auto' },
+                                e('a', {
+                                    href: '#wishlist',
+                                    onClick: (ev) => { ev.preventDefault(); navigateAndClose('#wishlist'); },
+                                    className: 'relative text-black flex items-center'
+                                },
+                                    e(Icon, { name: wishlistCount > 0 ? 'HeartFilled' : 'Heart', size: 20 }),
+                                    wishlistCount > 0 && e('span', { className: 'ml-1 text-xs font-martian-mono font-bold' }, wishlistCount)
+                                ),
+                                e('button', { onClick: () => setIsMenuOpen(!isMenuOpen) },
+                                    e(Icon, { name: isMenuOpen ? 'X' : 'Menu', size: 24 })
+                                )
                             )
                         )
                     )
@@ -346,7 +391,12 @@
                 isMenuOpen && e('div', { className: 'fixed inset-0 bg-white z-50 p-4 animate-fade-in md:hidden' },
                     e('div', { className: 'flex justify-between items-center mb-12'},
                         e('a', { href: '#home', onClick: (ev) => { ev.preventDefault(); navigateAndClose('#home'); }, className: 'flex items-center gap-3' },
-                            e('img', { src: './images/logo-icona.webp', alt: 'gdarchivio icona', className: 'w-8 h-8 rounded-full' }),
+                            e('img', { 
+                                src: './images/logo-icona.webp', 
+                                alt: 'gdarchivio icona', 
+                                className: 'w-8 h-8 rounded-full object-cover',
+                                onError: (ev) => { ev.target.src = createPlaceholderSvg("GD"); }
+                            }),
                             e('span', { className: 'font-bitcount-single font-medium text-4xl' }, 'gdarchivio')
                         ),
                         e('button', { className: 'md:hidden', onClick: () => setIsMenuOpen(false) },
@@ -359,21 +409,35 @@
                             href: item.page,
                             onClick: (ev) => { ev.preventDefault(); navigateAndClose(item.page); },
                             className: 'font-martian-mono uppercase tracking-wider text-2xl'
-                        }, item.label))
+                        }, item.label)),
+                        e('a', {
+                            href: '#wishlist',
+                            onClick: (ev) => { ev.preventDefault(); navigateAndClose('#wishlist'); },
+                            className: 'font-martian-mono uppercase tracking-wider text-2xl flex items-center gap-2'
+                        }, e(Icon, { name: 'HeartFilled', size: 20 }), `Saved (${wishlistCount})`)
                     )
                 )
             );
         };
 
-        const Footer = () => {
+        const Footer = ({ navigateTo }) => {
              return e('footer', { className: 'bg-white' },
                 e('div', { className: 'container mx-auto px-4 sm:px-6 lg:px-8' },
                     e('div', { className: 'py-12 text-left border-t border-gray-200' },
-                        e('a', { href: '#home', className: 'flex items-center gap-3 mb-6' },
-                            e('img', { src: './images/logo-icona.webp', alt: 'gdarchivio icona', className: 'w-8 h-8 rounded-full' }),
+                        e('a', { 
+                            href: '#home', 
+                            onClick: (ev) => { ev.preventDefault(); navigateTo('#home', null, { resetPage: true }); },
+                            className: 'flex items-center gap-3 mb-6' 
+                        },
+                            e('img', { 
+                                src: './images/logo-icona.webp', 
+                                alt: 'gdarchivio icona', 
+                                className: 'w-8 h-8 rounded-full object-cover',
+                                onError: (ev) => { ev.target.src = createPlaceholderSvg("GD"); }
+                            }),
                             e('span', { className: 'font-bitcount-single font-medium text-4xl' }, 'gdarchivio')
                         ),
-                        e('p', { className: 'font-martian-mono text-sm text-dark-gray max-w-md' }, 'curated fashion archive. authentic pieces from the world\'s most iconic maisons.'),
+                        e('p', { className: 'font-martian-mono text-sm text-dark-gray max-w-md' }, 'digital fashion archive. authentic pieces from the world\'s most iconic maisons.'),
                         e('a', {
                             href: 'https://www.instagram.com/gdarchivio',
                             target: '_blank',
@@ -468,17 +532,25 @@
 
         const ItemCard = ({ item, navigateTo, page }) => {
             const meta = [item.year, item.category, item.color, item.size].filter(Boolean).join(' • ');
+            const isSold = Boolean(item.sold && item.type === 'product');
+            const displayTitle = item.brand || item.author || "gdarchivio";
+            const initialImg = resolveImage(item.images && item.images[0], displayTitle);
+
             return e('div', {
                 className: "group cursor-pointer flex flex-col",
                 onClick: () => navigateTo(page, item)
             },
-                e('div', { className: "aspect-square bg-gray-100 overflow-hidden" },
+                e('div', { className: "aspect-square overflow-hidden relative" },
                     e('img', { 
-                        src: item.images[0], 
+                        src: initialImg, 
                         alt: item.name, 
                         loading: 'lazy',
-                        className: "w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" 
-                    })
+                        onError: (ev) => { ev.target.src = createPlaceholderSvg(displayTitle); },
+                        className: `w-full h-full object-cover group-hover:scale-105 transition-transform duration-300 ${isSold ? 'opacity-70' : ''}` 
+                    }),
+                    isSold && e('div', {
+                        className: 'absolute top-2 right-2 bg-black text-white text-xs font-martian-mono font-bold px-2 py-1 tracking-wider uppercase'
+                    }, 'SOLD')
                 ),
                 e('div', { className: 'mt-3 text-left flex-grow' },
                     e('h3', { className: "font-martian-mono uppercase font-bold text-sm text-black" }, item.author || item.brand),
@@ -510,6 +582,70 @@
                     e('button', { onClick: onClose, className: 'absolute top-4 right-4 text-gray-400 hover:text-black' }, e(Icon, { name: 'X', size: 24 })),
                     title && e('h3', { className: 'font-martian-mono uppercase font-bold text-center text-lg mb-6' }, title),
                     children
+                )
+            );
+        };
+
+        const Lightbox = ({ isOpen, onClose, images, currentIndex, onPrev, onNext, onTouchStart, onTouchEnd, itemTitle }) => {
+            useEffect(() => {
+                const handleKeyDown = (e) => {
+                    if (!isOpen) return;
+                    if (e.key === 'Escape') onClose();
+                    if (e.key === 'ArrowLeft') onPrev();
+                    if (e.key === 'ArrowRight') onNext();
+                };
+                if (isOpen) {
+                    document.body.classList.add('modal-open');
+                    window.addEventListener('keydown', handleKeyDown);
+                } else {
+                    document.body.classList.remove('modal-open');
+                }
+                return () => {
+                    document.body.classList.remove('modal-open');
+                    window.removeEventListener('keydown', handleKeyDown);
+                };
+            }, [isOpen, onPrev, onNext, onClose]);
+
+            if (!isOpen) return null;
+
+            const currentImg = resolveImage(images[currentIndex], itemTitle);
+
+            return e('div', {
+                className: 'fixed inset-0 bg-black bg-opacity-95 z-50 flex items-center justify-center animate-fade-in',
+                onClick: onClose,
+                onTouchStart: onTouchStart,
+                onTouchEnd: onTouchEnd
+            },
+                e('button', {
+                    onClick: onClose,
+                    className: 'absolute top-6 right-6 text-white hover:text-gray-300 p-2 z-50'
+                }, e(Icon, { name: 'X', size: 30 })),
+
+                e('div', {
+                    className: 'relative max-w-5xl max-h-[85vh] w-full h-full flex items-center justify-center p-4',
+                    onClick: (e) => e.stopPropagation()
+                },
+                    e('img', {
+                        src: currentImg,
+                        alt: 'Detail Zoom',
+                        onError: (ev) => { ev.target.src = createPlaceholderSvg(itemTitle); },
+                        className: 'max-w-full max-h-full object-contain select-none'
+                    }),
+
+                    images.length > 1 && e(Fragment, null,
+                        e('button', {
+                            onClick: onPrev,
+                            className: 'absolute left-4 top-1/2 -translate-y-1/2 text-white bg-black/50 hover:bg-black/80 p-3 rounded-full'
+                        }, e(Icon, { name: 'ArrowLeft', size: 24 })),
+                        e('button', {
+                            onClick: onNext,
+                            className: 'absolute right-4 top-1/2 -translate-y-1/2 text-white bg-black/50 hover:bg-black/80 p-3 rounded-full'
+                        }, e(Icon, { name: 'ArrowLeft', size: 24, className: 'transform rotate-180' }))
+                    ),
+
+                    e('div', {
+                        className: 'absolute bottom-4 left-1/2 -translate-x-1/2 bg-black/75 text-white text-xs font-martian-mono px-3 py-1.5 rounded-full'
+                    }, `${currentIndex + 1} / ${images.length}`)
                 )
             );
         };
@@ -601,7 +737,7 @@
                 e('button', {
                     onClick: () => onPageChange(currentPage - 1),
                     disabled: currentPage === 1,
-                    className: 'font-martian-mono text-sm uppercase disabled:text-gray-300'
+                    className: 'font-martian-mono text-sm uppercase disabled:text-gray-300 cursor-pointer disabled:cursor-not-allowed'
                 }, 'Prev'),
                 e('div', { className: 'flex items-center gap-2' },
                     pageNumbers.map(number => e('button', {
@@ -613,65 +749,142 @@
                 e('button', {
                     onClick: () => onPageChange(currentPage + 1),
                     disabled: currentPage === totalPages,
-                    className: 'font-martian-mono text-sm uppercase disabled:text-gray-300'
+                    className: 'font-martian-mono text-sm uppercase disabled:text-gray-300 cursor-pointer disabled:cursor-not-allowed'
                 }, 'Next')
             );
         };
         
-        // ==========================================================
-        // PAGINE
-        // ==========================================================
-        const HomePage = ({ navigateTo }) => {
-            return e('div', { className: "flex flex-col min-h-screen bg-white text-black" },
-                e('main', { className: "flex-grow flex flex-col justify-center items-center p-4" },
-                    e('header', { className: "text-center" },
-                        e('h1', { className: "font-bitcount-single font-medium text-6xl md:text-7xl" }, "gdarchivio"),
-                        e('p', { className: "font-martian-mono text-dark-gray tracking-widest mt-2" }, "fashion archive")
-                    ),
-                    e('nav', { className: "grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 md:gap-8 my-10 sm:my-12 w-full max-w-sm md:max-w-4xl" },
-                        e('div', { className: "group cursor-pointer text-center", onClick: () => navigateTo('#collection') },
-                            e('div', { className: "aspect-square bg-gray-100 overflow-hidden mb-4" }, e('img', { src: getPlaceholderImageUrl(500, 500, "Collection"), className: "w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" })),
-                            e('h3', { className: "font-martian-mono font-bold uppercase tracking-wider text-sm sm:text-base" }, "COLLECTION"),
-                            e('p', { className: "font-martian-mono text-xs text-cold-gray tracking-widest" }, "curated pieces")
-                        ),
-                        e('div', { className: "group cursor-pointer text-center", onClick: () => navigateTo('#archive') },
-                            e('div', { className: "aspect-square bg-gray-100 overflow-hidden mb-4" }, e('img', { src: getPlaceholderImageUrl(500, 500, "Archive"), className: "w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" })),
-                            e('h3', { className: "font-martian-mono font-bold uppercase tracking-wider text-sm sm:text-base" }, "ARCHIVE"),
-                            e('p', { className: "font-martian-mono text-xs text-cold-gray tracking-widest" }, "archive items")
-                        ),
-                        e('div', { className: "group cursor-pointer text-center", onClick: () => navigateTo('#library') },
-                            e('div', { className: "aspect-square bg-gray-100 overflow-hidden mb-4" }, e('img', { src: getPlaceholderImageUrl(500, 500, "Library"), className: "w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" })),
-                            e('h3', { className: "font-martian-mono font-bold uppercase tracking-wider text-sm sm:text-base" }, "LIBRARY"),
-                            e('p', { className: "font-martian-mono text-xs text-cold-gray tracking-widest" }, "fashion books")
-                        ),
-                        e('div', { className: "group cursor-pointer text-center", onClick: () => navigateTo('#contact') },
-                            e('div', { className: "aspect-square bg-gray-100 overflow-hidden mb-4" }, e('img', { src: getPlaceholderImageUrl(500, 500, "Contact"), className: "w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" })),
-                            e('h3', { className: "font-martian-mono font-bold uppercase tracking-wider text-sm sm:text-base" }, "CONTACT"),
-                            e('p', { className: "font-martian-mono text-xs text-cold-gray tracking-widest" }, "get in touch")
-                        )
-                    ),
-                    e('button', { className: "font-martian-mono uppercase tracking-wider border border-black px-8 py-3 rounded-full hover:bg-gray-100 transition-colors text-sm", onClick: () => navigateTo('#collection') }, "ENTER COLLECTION")
+        const CookieBanner = () => {
+            const [isVisible, setIsVisible] = useState(false);
+
+            useEffect(() => {
+                const consent = localStorage.getItem('gdarchivio_cookie_consent');
+                if (!consent) {
+                    setIsVisible(true);
+                }
+            }, []);
+
+            const handleAccept = () => {
+                localStorage.setItem('gdarchivio_cookie_consent', 'true');
+                setIsVisible(false);
+            };
+
+            if (!isVisible) {
+                return null;
+            }
+
+            return e('div', { className: 'fixed bottom-0 left-0 right-0 bg-black text-white p-4 flex flex-col sm:flex-row justify-between items-center z-50 animate-fade-in' },
+                e('p', { className: 'font-martian-mono text-xs text-center sm:text-left mb-2 sm:mb-0' },
+                    'This site uses technical cookies to enhance your experience. By continuing to browse, you consent to their use. ',
+                    e('a', { href: '#contact', className: 'underline hover:text-gray-300' }, 'Find out more.')
                 ),
-                e('footer', { className: "w-full py-6 px-4" },
-                    e('div', { className: "container mx-auto text-center" },
-                        e('div', { className: "border-b border-gray-300 w-20 mx-auto mb-4" }),
-                        e('p', { className: "font-martian-mono text-xs text-cold-gray uppercase tracking-widest" }, "ITALY • EST. 2025")
+                e('button', {
+                    onClick: handleAccept,
+                    className: 'bg-white text-black py-2 px-4 font-martian-mono uppercase tracking-wider text-xs font-bold hover:bg-gray-200 transition-colors flex-shrink-0'
+                }, 'OK')
+            );
+        };
+        
+        // HOME PAGE EDITORIALE: IMMAGINI ANTEPRIMA SOLO SU DESKTOP (PULITA SU MOBILE)
+        const HomePage = ({ navigateTo, products, libraryItems }) => {
+            const [activeImage, setActiveImage] = useState(null);
+
+            const previewCollection = products.find(p => p.type === 'product')?.images[0];
+            const previewArchive = products.find(p => p.type === 'archive')?.images[0];
+            const previewLibrary = libraryItems[0]?.images[0];
+
+            const navItems = [
+                { id: '01', title: 'Collection', subtitle: 'curated pieces', link: '#collection', img: previewCollection },
+                { id: '02', title: 'Archive', subtitle: 'permanent garments', link: '#archive', img: previewArchive },
+                { id: '03', title: 'Library', subtitle: 'fashion books', link: '#library', img: previewLibrary },
+                { id: '04', title: 'Contact', subtitle: 'inquiries & physical consultations', link: '#contact', img: './images/logo-icona.webp' }
+            ];
+
+            return e('div', { className: "flex flex-col min-h-screen bg-white text-black relative select-none" },
+                // Immagine d'anteprima solo ed esclusivamente su Desktop al passaggio del mouse
+                activeImage && e('div', {
+                    className: 'fixed right-8 lg:right-24 top-1/2 -translate-y-1/2 w-64 h-64 lg:w-80 lg:h-80 pointer-events-none hidden md:block animate-fade-in z-0'
+                },
+                    e('img', {
+                        src: activeImage,
+                        alt: 'preview',
+                        className: 'w-full h-full object-contain filter grayscale opacity-20 transition-all duration-300'
+                    })
+                ),
+
+                e('main', { className: "flex-grow flex flex-col justify-center container mx-auto px-6 lg:px-16 py-12 z-10" },
+                    e('header', { className: "mb-12 lg:mb-16 text-left" },
+                        e('div', { className: "flex items-center gap-4 mb-2" },
+                            e('img', { 
+                                src: './images/logo-icona.webp', 
+                                alt: 'gdarchivio icona', 
+                                className: 'w-10 h-10 sm:w-12 sm:h-12 rounded-full object-cover shadow-sm',
+                                onError: (ev) => { ev.target.src = createPlaceholderSvg("GD"); }
+                            }),
+                            e('h1', { className: "font-bitcount-single font-medium text-5xl sm:text-6xl lg:text-7xl" }, "gdarchivio")
+                        ),
+                        e('p', { className: "font-martian-mono text-dark-gray text-xs sm:text-sm tracking-widest uppercase" }, "digital fashion archive")
+                    ),
+
+                    e('nav', { className: "flex flex-col space-y-6 lg:space-y-8 max-w-2xl text-left" },
+                        navItems.map(item => e('div', {
+                            key: item.id,
+                            onMouseEnter: () => item.img && setActiveImage(item.img),
+                            onMouseLeave: () => setActiveImage(null),
+                            onClick: () => navigateTo(item.link, null, { resetPage: true }),
+                            className: "group cursor-pointer border-b border-gray-100 pb-4 transition-all hover:border-gray-300 flex items-center justify-between"
+                        },
+                            e('div', { className: "flex flex-col text-left flex-1" },
+                                e('div', { className: "flex items-baseline gap-3 sm:gap-4" },
+                                    e('span', { className: "font-martian-mono text-xs text-cold-gray group-hover:text-black transition-colors" }, `[${item.id}]`),
+                                    e('h2', { className: "font-martian-mono text-2xl sm:text-3xl lg:text-4xl uppercase tracking-tight group-hover:translate-x-1 transition-transform duration-200" }, item.title)
+                                ),
+                                e('p', { className: "font-martian-mono text-xs text-cold-gray mt-1 ml-8 sm:ml-10 uppercase tracking-wider" }, item.subtitle)
+                            )
+                        ))
                     )
+                ),
+
+                e('footer', { className: "w-full py-6 px-6 lg:px-16 border-t border-gray-100 flex flex-col sm:flex-row justify-between items-start sm:items-center text-xs font-martian-mono text-cold-gray uppercase tracking-widest gap-2" },
+                    e('span', null, "ITALY • EST. 2025"),
+                    e('a', {
+                        href: 'https://www.instagram.com/gdarchivio',
+                        target: '_blank',
+                        rel: 'noopener noreferrer',
+                        className: 'hover:text-black underline'
+                    }, 'Instagram')
                 )
             );
         };
         
         const ListPage = ({ items, navigateTo, page, options, searchQuery }) => {
+            const [currentPage, setCurrentPage] = useState(() => {
+                const savedPage = sessionStorage.getItem(page); 
+                return savedPage ? parseInt(savedPage, 10) : 1;
+            });
+
             const initialFilters = useMemo(() => Object.keys(options).reduce((acc, key) => ({ ...acc, [key]: [] }), {}), [options]);
             const [selectedFilters, setSelectedFilters] = useState(initialFilters);
             const [sortOrder, setSortOrder] = useState(sortOptions[0]);
-            const [currentPage, setCurrentPage] = useState(1);
             const itemsPerPage = 12;
 
             useEffect(() => {
-                setCurrentPage(1);
-            }, [selectedFilters, searchQuery]);
+                sessionStorage.setItem(page, currentPage);
+                forceScrollTop();
+            }, [currentPage, page]);
 
+            const queryStateRef = useRef({ filters: selectedFilters, search: searchQuery });
+
+            useEffect(() => {
+                const hasFiltersChanged = JSON.stringify(queryStateRef.current.filters) !== JSON.stringify(selectedFilters);
+                const hasSearchChanged = queryStateRef.current.search !== searchQuery;
+
+                if (hasFiltersChanged || hasSearchChanged) {
+                    setCurrentPage(1);
+                    queryStateRef.current = { filters: selectedFilters, search: searchQuery };
+                }
+            }, [selectedFilters, searchQuery]);
+            
             const handleFilterChange = useCallback((filterType, value) => {
                 setSelectedFilters(prevFilters => {
                     const currentValues = prevFilters[filterType] || [];
@@ -765,77 +978,148 @@
                 )
             );
         };
+
+        const WishlistPage = ({ items, navigateTo, onToggleWishlist }) => {
+            return e('main', { className: 'container mx-auto px-4 sm:px-6 lg:px-8 py-10' },
+                e('div', { className: 'mb-8' },
+                    e('h1', { className: 'font-martian-mono uppercase font-bold text-2xl mb-1' }, 'SAVED ITEMS'),
+                    e('p', { className: 'font-martian-mono text-sm text-cold-gray' }, `${items.length} ${items.length === 1 ? 'piece' : 'pieces'} in your wishlist`)
+                ),
+                items.length > 0
+                    ? e('div', { className: 'grid grid-cols-2 sm:grid-cols-2 lg:grid-cols-4 gap-x-6 gap-y-10' },
+                        items.map(item => {
+                            const isLibrary = item.type === 'book' || item.type === 'catalogue' || item.type === 'vhs' || item.type === 'album';
+                            const targetPage = isLibrary ? '#library' : (item.type === 'product' ? '#collection' : '#archive');
+                            return e('div', { key: item.id, className: 'relative flex flex-col group' },
+                                e(ItemCard, { item, navigateTo, page: targetPage }),
+                                e('button', {
+                                    onClick: (e) => { e.stopPropagation(); onToggleWishlist(item.id); },
+                                    className: 'mt-2 text-left font-martian-mono text-xs uppercase text-cold-gray hover:text-black underline'
+                                }, 'Remove from wishlist')
+                            );
+                        })
+                      )
+                    : e('div', { className: 'text-center py-24' },
+                        e('p', { className: 'font-martian-mono text-base font-bold mb-2' }, 'Your wishlist is empty'),
+                        e('p', { className: 'font-martian-mono text-sm text-cold-gray mb-6' }, 'Explore our archive and save your favorite pieces.'),
+                        e('button', {
+                            onClick: () => navigateTo('#collection', null, { resetPage: true }),
+                            className: 'font-martian-mono uppercase border border-black px-6 py-2.5 text-xs hover:bg-black hover:text-white transition-colors'
+                        }, 'Browse Collection')
+                      )
+            );
+        };
         
-        const DetailPage = ({ item, navigateTo }) => {
+        const DetailPage = ({ item, navigateTo, wishlist, onToggleWishlist }) => {
             const [modal, setModal] = useState(null);
             const [currentImageIndex, setCurrentImageIndex] = useState(0); 
-            const [wishlist, setWishlist] = useState([]);
+            const [isLightboxOpen, setIsLightboxOpen] = useState(false);
             const [shareFeedback, setShareFeedback] = useState('');
             
+            const touchStartX = useRef(null);
+            const touchEndX = useRef(null);
+
+            const isSold = Boolean(item.sold && item.type === 'product');
+            const displayTitle = item.brand || item.author || "gdarchivio";
+            const imagesList = (item.images && item.images.length > 0) ? item.images : [createPlaceholderSvg(displayTitle)];
+
             const goToPreviousImage = () => {
                 const isFirstImage = currentImageIndex === 0;
-                const newIndex = isFirstImage ? item.images.length - 1 : currentImageIndex - 1;
+                const newIndex = isFirstImage ? imagesList.length - 1 : currentImageIndex - 1;
                 setCurrentImageIndex(newIndex);
             };
 
             const goToNextImage = () => {
-                const isLastImage = currentImageIndex === item.images.length - 1;
+                const isLastImage = currentImageIndex === imagesList.length - 1;
                 const newIndex = isLastImage ? 0 : currentImageIndex + 1;
                 setCurrentImageIndex(newIndex);
             };
 
+            const handleTouchStart = (e) => {
+                touchEndX.current = null;
+                touchStartX.current = e.targetTouches[0].clientX;
+            };
+
+            const handleTouchMove = (e) => {
+                touchEndX.current = e.targetTouches[0].clientX;
+            };
+
+            const handleTouchEnd = () => {
+                if (!touchStartX.current || !touchEndX.current) return;
+                const distance = touchStartX.current - touchEndX.current;
+                const isLeftSwipe = distance > 45;
+                const isRightSwipe = distance < -45;
+
+                if (isLeftSwipe && imagesList.length > 1) {
+                    goToNextImage();
+                }
+                if (isRightSwipe && imagesList.length > 1) {
+                    goToPreviousImage();
+                }
+            };
+
             useEffect(() => {
-                const savedWishlist = JSON.parse(localStorage.getItem('wishlist')) || [];
-                setWishlist(savedWishlist);
                 setCurrentImageIndex(0);
             }, [item]);
 
-            const handleToggleWishlist = (itemId) => {
-                const newWishlist = wishlist.includes(itemId)
-                    ? wishlist.filter(id => id !== itemId)
-                    : [...wishlist, itemId];
-                setWishlist(newWishlist);
-                localStorage.setItem('wishlist', JSON.stringify(newWishlist));
-            };
+            // CONDIVISIONE OTTIMIZZATA MOBILE (WHATSAPP DIRETTO) E DESKTOP (APPUNTI)
+            const handleShare = () => {
+                const shareUrl = window.location.href;
+                const isMobile = /iPhone|iPad|iPod|Android/i.test(navigator.userAgent);
 
-            const handleShare = async () => {
-                const shareData = {
-                    title: item.name,
-                    text: `Check out this from gdarchivio: ${item.name}`,
-                    url: window.location.href
-                };
-                try {
-                    if (navigator.share) {
-                        await navigator.share(shareData);
-                    } else {
-                        throw new Error('Web Share API not supported');
-                    }
-                } catch (err) {
-                    navigator.clipboard.writeText(window.location.href).then(() => {
-                        setShareFeedback('Link copied!');
-                        setTimeout(() => setShareFeedback(''), 2000);
-                    });
+                if (isMobile) {
+                    const text = encodeURIComponent(`gdarchivio | ${item.name}: ${shareUrl}`);
+                    window.open(`https://api.whatsapp.com/send?text=${text}`, '_blank');
+                    return;
+                }
+
+                if (navigator.clipboard && navigator.clipboard.writeText) {
+                    navigator.clipboard.writeText(shareUrl)
+                        .then(() => {
+                            setShareFeedback('LINK COPIED!');
+                            setTimeout(() => setShareFeedback(''), 2500);
+                        })
+                        .catch(() => {
+                            window.prompt("Copy link:", shareUrl);
+                        });
+                } else {
+                    window.prompt("Copy link:", shareUrl);
                 }
             };
             
             const isWishlisted = wishlist.includes(item.id);
-            const pageType = item.type === 'book' ? 'library' : (item.type === 'product' ? 'collection' : 'archive');
+            const isLibraryType = item.type === 'book' || item.type === 'catalogue' || item.type === 'vhs' || item.type === 'album';
+            const pageType = isLibraryType ? 'library' : (item.type === 'product' ? 'collection' : 'archive');
             const goBackUrl = `#${pageType}`;
             const backButtonText = `Back to ${pageType}`;
 
             const renderDetails = () => {
-                const details = [ { label: 'category', value: item.category }, { label: 'color', value: item.color }, { label: 'size', value: item.size }, { label: 'year', value: item.year }, { label: 'condition', value: item.condition }, { label: 'material', value: item.material }, { label: 'author', value: item.author }, { label: 'publisher', value: item.publisher }];
-                return details.filter(d => d.value).map(d => 
-                    e('div', { key: d.label, className: 'flex justify-between text-sm py-2' },
-                        e('span', { className: 'font-martian-mono text-cold-gray' }, d.label.toLowerCase()),
-                        e('span', { className: 'font-martian-mono' }, d.value)
-                    )
-                );
+                const details = [ 
+                    { label: 'category', value: item.category }, 
+                    { label: 'color', value: item.color }, 
+                    { label: 'size', value: item.size }, 
+                    { label: 'year', value: item.year }, 
+                    { label: 'condition', value: item.condition }, 
+                    { label: 'material', value: item.material }, 
+                    { label: 'author', value: item.author }, 
+                    { label: 'publisher', value: item.publisher }
+                ];
+                return details
+                    .filter(d => d.value && d.value !== "..." && d.value !== null)
+                    .map(d => 
+                        e('div', { key: d.label, className: 'flex justify-between text-sm py-2' },
+                            e('span', { className: 'font-martian-mono text-cold-gray' }, d.label.toLowerCase()),
+                            e('span', { className: 'font-martian-mono' }, d.value)
+                        )
+                    );
             };
 
             const renderMeasurements = () => {
                 if (!item.measurements || Object.keys(item.measurements).length === 0) return null;
-                return Object.entries(item.measurements).map(([key, value]) => 
+                const validMeasurements = Object.entries(item.measurements).filter(([_, v]) => v && v !== "...");
+                if (validMeasurements.length === 0) return null;
+
+                return validMeasurements.map(([key, value]) => 
                     e('div', { key: key, className: 'flex justify-between text-sm py-2' },
                         e('span', { className: 'font-martian-mono text-cold-gray' }, key.toLowerCase()),
                         e('span', { className: 'font-martian-mono' }, value)
@@ -844,16 +1128,24 @@
             };
 
             const renderActionButtons = () => {
+                if (isSold) {
+                    return e('div', { className: 'mt-6 p-4 bg-gray-100 text-center font-martian-mono uppercase tracking-wider text-sm text-cold-gray font-bold' }, 'Item Sold Out');
+                }
+
                 const buttons = [];
-                if(item.type === 'archive' || item.type === 'book'){
+                if (item.type === 'archive' || isLibraryType) {
                     buttons.push(e('button', { key: 'inquiry', onClick: () => setModal('inquiry'), className: 'w-full bg-black text-white py-3 font-martian-mono uppercase tracking-wider text-sm hover:bg-dark-gray transition-colors' }, 'Contact for Inquiry'));
                 }
-                if(item.type === 'product'){
+                if (item.type === 'product') {
                      buttons.push(e('button', { key: 'inquiry', onClick: () => setModal('inquiry'), className: 'w-full bg-black text-white py-3 font-martian-mono uppercase tracking-wider text-sm hover:bg-dark-gray transition-colors' }, 'Contact for Inquiry'));
-                     buttons.push(e('button', { key: 'platforms', onClick: () => setModal('platforms'), className: 'w-full border border-black text-black py-3 font-martian-mono uppercase tracking-wider text-sm hover:bg-gray-100 transition-colors' }, 'Available On Platforms'));
+                     if (item.purchaseLinks && Object.keys(item.purchaseLinks).length > 0) {
+                         buttons.push(e('button', { key: 'platforms', onClick: () => setModal('platforms'), className: 'w-full border border-black text-black py-3 font-martian-mono uppercase tracking-wider text-sm hover:bg-gray-100 transition-colors' }, 'Available On Platforms'));
+                     }
                 }
                 return e('div', { className: 'mt-6 space-y-2' }, ...buttons);
             };
+
+            const mainImgSrc = resolveImage(imagesList[currentImageIndex], displayTitle);
 
             return e(Fragment, null,
                 e('main', { className: 'container mx-auto px-4 sm:px-6 lg:px-8 py-8' },
@@ -864,30 +1156,43 @@
                     }, e(Icon, { name: 'ArrowLeft', size: 16 }), backButtonText),
                     e('div', { className: 'grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-12' },
                         e('div', { className: 'flex flex-col gap-4' },
-                             e('div', { className: 'flex-1 aspect-square bg-gray-100 relative' },
+                             e('div', { 
+                                className: 'flex-1 aspect-square relative select-none cursor-zoom-in',
+                                onTouchStart: handleTouchStart,
+                                onTouchMove: handleTouchMove,
+                                onTouchEnd: handleTouchEnd,
+                                onClick: () => setIsLightboxOpen(true)
+                             },
                                 e('img', { 
-                                    src: item.images[currentImageIndex], 
+                                    src: mainImgSrc, 
                                     alt: item.name, 
                                     loading: 'lazy',
-                                    className: 'w-full h-full object-contain' 
+                                    onError: (ev) => { ev.target.src = createPlaceholderSvg(displayTitle); },
+                                    className: 'w-full h-full object-contain pointer-events-none' 
                                 }),
                                 
-                                item.images.length > 1 && e(Fragment, null,
-                                    e('button', { onClick: goToPreviousImage, className: 'absolute top-1/2 left-2 -translate-y-1/2 bg-white/70 p-2 rounded-full hover:bg-white transition-all' },
-                                        e(Icon, { name: 'ArrowLeft', size: 24 })
-                                    ),
-                                    e('button', { onClick: goToNextImage, className: 'absolute top-1/2 right-2 -translate-y-1/2 bg-white/70 p-2 rounded-full hover:bg-white transition-all' },
-                                        e(Icon, { name: 'ArrowLeft', size: 24, className: 'transform rotate-180' })
-                                    )
+                                isSold && e('div', {
+                                    className: 'absolute top-4 right-4 bg-black text-white text-sm font-martian-mono font-bold px-3 py-1.5 tracking-wider uppercase'
+                                }, 'SOLD'),
+
+                                e('div', {
+                                    className: 'absolute bottom-3 left-3 bg-white/80 backdrop-blur-sm text-black text-xs font-martian-mono px-2.5 py-1 rounded'
+                                }, `${currentImageIndex + 1} / ${imagesList.length}`),
+
+                                e('div', {
+                                    className: 'absolute bottom-3 right-3 bg-white/80 backdrop-blur-sm p-1.5 rounded hover:bg-white transition-all text-black'
+                                }, e(Icon, { name: 'Maximize', size: 14 })),
+
+                                imagesList.length > 1 && e(Fragment, null,
+                                    e('button', { 
+                                        onClick: (e) => { e.stopPropagation(); goToPreviousImage(); }, 
+                                        className: 'hidden md:block absolute top-1/2 left-2 -translate-y-1/2 bg-white/70 p-2 rounded-full hover:bg-white transition-all shadow' 
+                                    }, e(Icon, { name: 'ArrowLeft', size: 24 })),
+                                    e('button', { 
+                                        onClick: (e) => { e.stopPropagation(); goToNextImage(); }, 
+                                        className: 'hidden md:block absolute top-1/2 right-2 -translate-y-1/2 bg-white/70 p-2 rounded-full hover:bg-white transition-all shadow' 
+                                    }, e(Icon, { name: 'ArrowLeft', size: 24, className: 'transform rotate-180' }))
                                 )
-                            ),
-                            e('div', { className: 'flex flex-row gap-2 flex-wrap' },
-                                item.images.map((img, index) => e('img', { 
-                                  key: index, src: img, alt: `Thumbnail ${index+1}`, 
-                                  loading: 'lazy',
-                                  onClick: () => setCurrentImageIndex(index),
-                                  className: `w-24 h-24 object-contain cursor-pointer bg-gray-100 ${currentImageIndex === index ? 'outline outline-2 outline-black' : ''}`
-                                }))
                             )
                         ),
                         e('div', { className: 'sticky top-24 self-start z-10' },
@@ -897,8 +1202,8 @@
                                     e('h1', { className: 'font-martian-mono text-xl uppercase mt-1' }, item.name)
                                 ),
                                 e('div', { className: 'flex items-center gap-x-3' },
-                                    e('span', { className: `text-xs text-cold-gray transition-opacity duration-300 ${shareFeedback ? 'opacity-100' : 'opacity-0'}` }, shareFeedback),
-                                    e('button', { onClick: () => handleToggleWishlist(item.id), className: isWishlisted ? 'text-black' : 'text-cold-gray hover:text-black' }, 
+                                    e('span', { className: `text-xs font-bold text-black transition-opacity duration-300 ${shareFeedback ? 'opacity-100' : 'opacity-0'}` }, shareFeedback),
+                                    e('button', { onClick: () => onToggleWishlist(item.id), className: isWishlisted ? 'text-black' : 'text-cold-gray hover:text-black' }, 
                                         e(Icon, { name: isWishlisted ? 'HeartFilled' : 'Heart', size: 20 })
                                     ),
                                     e('button', { onClick: handleShare, className: 'text-cold-gray hover:text-black' }, 
@@ -914,7 +1219,7 @@
                                 e('h4', { className: 'font-martian-mono text-sm uppercase font-bold mb-2' }, 'PRODUCT DETAILS'),
                                 renderDetails()
                             ),
-                            e('div', { className: 'py-6' },
+                            renderMeasurements() && e('div', { className: 'py-6' },
                                 e('h4', { className: 'font-martian-mono text-sm uppercase font-bold mb-2' }, 'MEASUREMENTS'),
                                 renderMeasurements()
                             ),
@@ -922,13 +1227,24 @@
                             e('ul', { className: 'mt-6 space-y-1 text-xs text-cold-gray font-martian-mono list-disc list-outside pl-4' },
                                 e('li', null, 'all products are carefully authenticated'),
                                 e('li', null, 'detailed condition reports available'),
-                                e('li', null, 'archive consultation by appointment')
+                                e('li', null, 'archive consultation & styling pulls by appointment')
                             )
                         )
                     )
                 ),
                 e(Modal, { isOpen: modal === 'inquiry', onClose: () => setModal(null), title: 'PRODUCT INQUIRY' }, e(InquiryForm, { item })),
-                e(Modal, { isOpen: modal === 'platforms', onClose: () => setModal(null), title: 'AVAILABLE ON' }, e(PlatformsList, { item }))
+                e(Modal, { isOpen: modal === 'platforms', onClose: () => setModal(null), title: 'AVAILABLE ON' }, e(PlatformsList, { item })),
+                e(Lightbox, {
+                    isOpen: isLightboxOpen,
+                    onClose: () => setIsLightboxOpen(false),
+                    images: imagesList,
+                    currentIndex: currentImageIndex,
+                    onPrev: goToPreviousImage,
+                    onNext: goToNextImage,
+                    onTouchStart: handleTouchStart,
+                    onTouchEnd: handleTouchEnd,
+                    itemTitle: displayTitle
+                })
             );
         };
         
@@ -970,7 +1286,7 @@
 
             return e('main', { className: 'container mx-auto px-4 sm:px-6 lg:px-8 py-12' },
                  e('h2', { className: 'font-martian-mono uppercase font-bold text-xl mb-1' }, 'CONTACT'),
-                 e('p', { className: 'font-martian-mono text-sm text-dark-gray' }, 'questions about a specific piece? want more information? we\'re here to help.'),
+                 e('p', { className: 'font-martian-mono text-sm text-dark-gray' }, 'inquiries, private viewings, archival pulls & research consultations.'),
                  e('div', { className: 'border-b border-gray-200 mt-4 mb-10' }),
                 e('div', { className: 'grid grid-cols-1 md:grid-cols-2 gap-x-12' },
                     e('div', { className: 'mb-12 md:mb-0' },
@@ -982,8 +1298,9 @@
                                 e(FormInput, { id: 'email', label: 'Email', type: 'email', placeholder: 'your.email@example.com' }),
                                 e(FormSelect, { id: 'subject', label: 'Subject' },
                                     e('option', { value: '' }, 'select message subject'),
-                                    e('option', { value: 'inquiry' }, 'product inquiry'),
-                                    e('option', { value: 'research' }, 'research request'),
+                                    e('option', { value: 'inquiry' }, 'product acquisition inquiry'),
+                                    e('option', { value: 'rental' }, 'archival pulls & editorial rental'),
+                                    e('option', { value: 'research' }, 'archive research / appointment'),
                                     e('option', { value: 'other' }, 'other')
                                 ),
                                 e(FormTextarea, { id: 'message', label: 'Message', placeholder: 'write your message here…' }),
@@ -1005,15 +1322,15 @@
                            e('a', {href: 'https://www.instagram.com/gdarchivio', target: '_blank', rel: 'noopener noreferrer', className: 'flex items-center gap-2 text-sm font-martian-mono'}, e(Icon, {name: 'Instagram'}), 'Instagram')
                         ),
                         e('div', null,
-                            e('h4', { className: 'font-martian-mono uppercase font-bold text-sm mb-4' }, 'Frequently Asked'),
+                            e('h4', { className: 'font-martian-mono uppercase font-bold text-sm mb-4' }, 'Archive Services & FAQ'),
                             e('div', { className: 'space-y-4' },
                                 e('div', null,
-                                  e('p', { className: 'font-martian-mono text-sm font-bold' }, 'IS THIS AN ONLINE ARCHIVE ONLY?'),
-                                  e('p', { className: 'font-martian-mono text-sm mt-1 text-dark-gray' }, 'yes, gdarchivio operates as a digital fashion archive. Consultations and viewing can be arranged by appointment.')
+                                  e('p', { className: 'font-martian-mono text-sm font-bold' }, 'ARCHIVAL PULLS & EDITORIAL RENTAL'),
+                                  e('p', { className: 'font-martian-mono text-sm mt-1 text-dark-gray' }, 'Select archive pieces are available for editorial pulls and styling consultations upon request.')
                                 ),
                                 e('div', null,
-                                  e('p', { className: 'font-martian-mono text-sm font-bold' }, 'CAN I CONTRIBUTE TO THE ARCHIVE?'),
-                                  e('p', { className: 'font-martian-mono text-sm mt-1 text-dark-gray' }, 'we welcome contributions from collectors and fashion enthusiasts. Contact us to discuss adding pieces to our archive.')
+                                  e('p', { className: 'font-martian-mono text-sm font-bold' }, 'ARCHIVE CONSULTATIONS & VIEWING'),
+                                  e('p', { className: 'font-martian-mono text-sm mt-1 text-dark-gray' }, 'Physical viewing and consultations for researchers, designers and collectors can be scheduled by appointment.')
                                 )
                             )
                         )
@@ -1022,15 +1339,29 @@
             );
         };
 
-        // ==========================================================
-        // APPLICAZIONE PRINCIPALE E ROUTING
-        // ==========================================================
         const App = () => {
             const [route, setRoute] = useState(window.location.hash || '#home');
             const [products, setProducts] = useState([]);
             const [libraryItems, setLibraryItems] = useState([]);
             const [searchQuery, setSearchQuery] = useState('');
             const [dynamicFilterOptions, setDynamicFilterOptions] = useState(null);
+            const [wishlist, setWishlist] = useState(() => {
+                try {
+                    return JSON.parse(localStorage.getItem('wishlist')) || [];
+                } catch (e) {
+                    return [];
+                }
+            });
+
+            const handleToggleWishlist = useCallback((itemId) => {
+                setWishlist(prev => {
+                    const newWishlist = prev.includes(itemId)
+                        ? prev.filter(id => id !== itemId)
+                        : [...prev, itemId];
+                    localStorage.setItem('wishlist', JSON.stringify(newWishlist));
+                    return newWishlist;
+                });
+            }, []);
 
             useEffect(() => {
                 Promise.all([
@@ -1046,20 +1377,25 @@
             useEffect(() => {
                 const handleHashChange = () => {
                     setRoute(window.location.hash || '#home');
-                    window.scrollTo(0, 0);
+                    forceScrollTop();
                 };
                 window.addEventListener('hashchange', handleHashChange);
                 handleHashChange();
                 return () => window.removeEventListener('hashchange', handleHashChange);
             }, []);
             
-            const navigateTo = useCallback((path, item = null) => {
+            const navigateTo = useCallback((path, item = null, options = {}) => {
                 const newRoute = item ? `${path}/${item.id}` : path;
+
+                if (options.resetPage) {
+                    sessionStorage.removeItem(path);
+                }
+                
                 if (window.location.hash !== newRoute) {
                   window.history.pushState(null, '', newRoute);
                 }
                 setRoute(newRoute);
-                window.scrollTo(0, 0);
+                forceScrollTop();
             }, []);
 
             const renderPage = () => {
@@ -1084,29 +1420,32 @@
 
                 switch (page) {
                     case 'collection':
-                        return id ? e(DetailPage, { item, navigateTo }) : e(ListPage, { items: products.filter(p => p.type === 'product'), navigateTo, page: '#collection', options: dynamicFilterOptions.collection, searchQuery: searchQuery });
+                        return id ? e(DetailPage, { item, navigateTo, wishlist, onToggleWishlist: handleToggleWishlist }) : e(ListPage, { items: products.filter(p => p.type === 'product'), navigateTo, page: '#collection', options: dynamicFilterOptions.collection, searchQuery: searchQuery });
                     case 'archive':
-                        return id ? e(DetailPage, { item, navigateTo }) : e(ListPage, { items: products.filter(p => p.type === 'archive'), navigateTo, page: '#archive', options: dynamicFilterOptions.archive, searchQuery: searchQuery });
+                        return id ? e(DetailPage, { item, navigateTo, wishlist, onToggleWishlist: handleToggleWishlist }) : e(ListPage, { items: products.filter(p => p.type === 'archive'), navigateTo, page: '#archive', options: dynamicFilterOptions.archive, searchQuery: searchQuery });
                     case 'library':
-                        return id ? e(DetailPage, { item, navigateTo }) : e(ListPage, { items: libraryItems, navigateTo, page: '#library', options: dynamicFilterOptions.library, searchQuery: searchQuery });
+                        return id ? e(DetailPage, { item, navigateTo, wishlist, onToggleWishlist: handleToggleWishlist }) : e(ListPage, { items: libraryItems, navigateTo, page: '#library', options: dynamicFilterOptions.library, searchQuery: searchQuery });
+                    case 'wishlist':
+                        const wishlistItems = allItems.filter(p => wishlist.includes(p.id));
+                        return e(WishlistPage, { items: wishlistItems, navigateTo, onToggleWishlist: handleToggleWishlist });
                     case 'contact':
                         return e(ContactPage, { navigateTo });
                     case 'home':
                     default:
-                        return e(HomePage, { navigateTo });
+                        return e(HomePage, { navigateTo, products, libraryItems });
                 }
             };
             
             const isHomePage = route === '#home' || route === '';
 
-            return e('div', { key: route, className: 'animate-fade-in' },
-                !isHomePage && e(Header, { navigateTo, currentRoute: route, searchQuery: searchQuery, onSearchChange: setSearchQuery }),
+            return e('div', { key: route, className: 'relative min-h-screen' }, 
+                !isHomePage && e(Header, { navigateTo, currentRoute: route, searchQuery: searchQuery, onSearchChange: setSearchQuery, wishlistCount: wishlist.length }),
                 renderPage(),
-                !isHomePage && e(Footer)
+                !isHomePage && e(Footer, { navigateTo }),
+                e(CookieBanner)
             );
         };
         
-        // --- Avvio dell'applicazione ---
         const rootElement = document.getElementById('root');
         if (rootElement) {
             createRoot(rootElement).render(e(App));
